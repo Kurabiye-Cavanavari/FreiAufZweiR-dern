@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Home",
+    "route": "Route",
+    "gallery": "Galerij",
+    "community": "Community",
+    "story": "Verhaal",
+    "support": "Steun"
+  },
+  "hero": {
+    "badge": "120-daagse Continentale Expeditie",
+    "title": "120 Dagen Europa-Tour",
+    "subtitle": "Eén reis. Duizenden kilometers. Ontelbare verhalen.",
+    "line": "Van Berlijn naar Istanboel. Van asfalt naar legende.",
+    "cta_explore": "Verken de route",
+    "cta_join": "Doe mee aan de expeditie",
+    "cta_watch": "Bekijk de reis",
+    "scroll": "Scrol"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Dit is geen reis. Dit is een continent, geschreven in brandstof en stilte.",
+    "body": "Vier fasen. Zesentwintig landen. Tweeënzeventig grote steden. Duizenden dorpen die geen kaart zich herinnert. Eén rijder. Eén Kawasaki Vulcan S. Honderdtwintig dagen."
+  },
+  "support": {
+    "badge": "Deze expeditie bestaat nog niet",
+    "title": "Word deel van de reis",
+    "kicker": "De motor is koud. Jij bent de vonk.",
+    "lead": "Asphalt Odyssey is een droom die wacht om aangestoken te worden. Zonder mensen zoals jij start de motor nooit.",
+    "body": "Elke kilometer van deze 120-daagse expeditie door meer dan 25 landen hangt af van de mensen die erin geloven. Geen sponsors. Geen tv-deal. Alleen jij. Jouw steun vult de tank, repareert de machine, voedt de rijder en zet de camera op het juiste moment op de juiste plek.",
+    "cta_donate": "Geef de expeditie brandstof",
+    "cta_share": "Deel de missie",
+    "why_title": "Waar je steun naartoe gaat",
+    "why_1": "Brandstof & veerboten door 26 landen",
+    "why_2": "Onderhoud, banden, olie, onderdelen",
+    "why_3": "Camera's, drones, documentaire-uitrusting",
+    "why_4": "Verblijf in dorpen die Google niet kent",
+    "status": "Status: pre-launch — inzameling open.",
+    "tagline": "Zelfde wind. Zelfde weg. Eén familie."
+  },
+  "numbers": {
+    "eyebrow": "De schaal",
+    "days_label": "Rijdagen",
+    "km_label": "Kilometers",
+    "cities_label": "Grote steden",
+    "countries_label": "Landen",
+    "villages_label": "Dorpen",
+    "riders_label": "Rijders aan boord"
+  },
+  "road": {
+    "title": "De Weg",
+    "body": "Niet de snelweg. Niet de tol. De vergeten linten tussen bergen, het natte asfalt van een kustdorp om vier uur, het grind dat een uitzicht onthult dat geen ansichtkaart ooit verkocht."
+  },
+  "machine": {
+    "title": "De Machine",
+    "body": "Een Kawasaki Vulcan S — ontdaan van schijn, gehuld in leer. Zijtassen. Zwarte tank. Een motor die niet schreeuwt. Hij rijdt gewoon door.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium leren zijtassen",
+    "spec_3": "Gebouwd voor de lange horizon"
+  },
+  "experience": {
+    "title": "De Ervaring",
+    "body": "Vrijheid is geen slogan. Het is een tank die nog één dorp meegaat. Broederschap is een vreemde die je koffie geeft op een bergpas. Transformatie is wat je mee naar huis brengt en nooit hebt ingepakt.",
+    "line_1": "Eenzaamheid op alpenpassen.",
+    "line_2": "Broederschap bij grenzeloze vuren.",
+    "line_3": "Het verborgen Europa dat niemand filmt."
+  },
+  "berlin": {
+    "title": "Berlijn naar Istanboel",
+    "from": "Brandenburger Tor",
+    "to": "Hagia Sophia",
+    "body": "Twee steden. Eén boog. Daartussen het hele continent — en elke versie van jezelf die je nooit hebt ontmoet."
+  },
+  "route_section": {
+    "eyebrow": "De vier hoofdstukken",
+    "title": "Eén continent. Vier bewegingen.",
+    "subtitle": "Kies een fase om het hoofdstuk te openen.",
+    "view_full": "Bekijk de hele route"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Noord-Europa / Baltische Staten / Scandinavië",
+      "days": "Dag 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "West-Europa Lus",
+      "days": "Dag 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Alpen- / Middellandse Corridor",
+      "days": "Dag 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balkan & Oost-Europa",
+      "days": "Dag 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Veldnotities",
+    "title": "Beelden van de weg",
+    "subtitle": "Dronelijnen, nat asfalt, verborgen dorpen.",
+    "view_all": "Open de galerij"
+  },
+  "community": {
+    "eyebrow": "Rij met ons mee",
+    "title": "Sluit je aan bij het konvooi",
+    "subtitle": "Voeg je naam toe aan de rijders die deze expeditie dragen. We sturen brieven die ruiken naar regen en motorolie.",
+    "email_placeholder": "jouw@email.com",
+    "name_placeholder": "Je naam (optioneel)",
+    "city_placeholder": "Je stad (optioneel)",
+    "message_placeholder": "Een regel, als je wilt",
+    "submit": "Word lid van het konvooi",
+    "submitting": "Versturen…",
+    "thanks": "Welkom in de familie. Check binnenkort je inbox.",
+    "error": "Er ging iets mis. Probeer opnieuw.",
+    "social_title": "Volg de reis",
+    "social_body": "Dagelijkse fragmenten op Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Expeditiekalender",
+    "meetup_body": "Ontmoetingspunten verschijnen hier zodra de data vaststaan.",
+    "meetup_coming": "Data binnenkort"
+  },
+  "story": {
+    "eyebrow": "Het verhaal",
+    "title": "Een rijder. Een machine. Een continent.",
+    "rider_title": "De Rijder",
+    "rider_body": "Zwart leer. Een gezicht dat nooit helemaal getoond wordt. Geen merk — een aanwezigheid. De rijder is het deel van jou dat wil vertrekken en nooit om toestemming vroeg.",
+    "machine_title": "De Machine",
+    "machine_body": "Een Kawasaki Vulcan S met leren zijtassen. Stil genoeg voor dorpen, sterk genoeg voor bergen.",
+    "mission_title": "De Missie",
+    "mission_body": "Filmen, schrijven, rijden — het Europa terugbrengen dat naast de snelweg leeft. De bakkers om vijf uur, de herders op 3.000 meter, de koplampen die door mist worden opgeslokt.",
+    "philosophy_title": "De Filosofie",
+    "philosophy_body": "Vrijheid is geen vlucht.\nVrijheid is controle over je eigen richting.\n\nElke kilometer wordt verdiend.\nElke fase van de weg verandert de rijder.\nAndere landen. Andere talen. Hetzelfde motorgeluid."
+  },
+  "footer": {
+    "tagline": "Zelfde wind. Zelfde weg. Eén familie.",
+    "follow": "Volgen",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Alle rechten voorbehouden.",
+    "language": "Taal"
+  },
+  "common": {
+    "learn_more": "Meer",
+    "back": "Terug",
+    "of": "van",
+    "to": "naar"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "nav": { "home": "Ana Sayfa", "route": "Güzergah", "gallery": "Galeri", "community": "Topluluk", "story": "Hikaye", "support": "Destekle" },
+  "hero": {
+    "badge": "120 Günlük Kıta Seferi",
+    "title": "120 Gün Avrupa Turu",
+    "subtitle": "Tek bir yolculuk. Binlerce kilometre. Sayısız hikaye.",
+    "line": "Berlin'den İstanbul'a. Asfalttan efsaneye.",
+    "cta_explore": "Güzergahı Keşfet",
+    "cta_join": "Sefere Katıl",
+    "cta_watch": "Yolculuğu İzle",
+    "scroll": "Kaydır"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Bu bir yolculuk değil. Bu yakıt ve sessizlikle yazılmış bir kıta.",
+    "body": "Dört faz. Yirmi altı ülke. Yetmiş iki büyük şehir. Hiçbir haritanın hatırlamadığı binlerce köy. Tek bir sürücü. Tek bir Kawasaki Vulcan S. Yüz yirmi gün."
+  },
+  "support": {
+    "badge": "Bu Sefer Henüz Başlamadı",
+    "title": "Yolculuğun Parçası Ol",
+    "kicker": "Motor soğuk. Sen kıvılcımsın.",
+    "lead": "Asphalt Odyssey ateşlenmeyi bekleyen bir hayal. Senin gibi insanlar olmadan motor asla çalışmaz.",
+    "body": "25'ten fazla ülkeden geçen bu 120 günlük seferin her kilometresi, ona inanan insanlara bağlı. Sponsor yok. TV anlaşması yok. Sadece sen varsın. Senin desteğin depoyu dolduruyor, makineyi onarıyor, sürücüyü besliyor ve kamerayı doğru anda doğru yere koyuyor.",
+    "cta_donate": "Sefere Yakıt Ver",
+    "cta_share": "Misyonu Paylaş",
+    "why_title": "Desteğin nereye gidiyor",
+    "why_1": "26 ülke boyunca yakıt ve feribotlar",
+    "why_2": "Bakım, lastik, yağ, parçalar",
+    "why_3": "Kameralar, dronlar, belgesel ekipmanı",
+    "why_4": "Google'da adı bile olmayan köylerde konaklama",
+    "status": "Durum: Lansman öncesi — bağış toplama açık.",
+    "tagline": "Aynı rüzgar. Aynı yol. Tek bir aile."
+  },
+  "numbers": {
+    "eyebrow": "Ölçek",
+    "days_label": "Sürüş Günü",
+    "km_label": "Kilometre",
+    "cities_label": "Büyük Şehir",
+    "countries_label": "Ülke",
+    "villages_label": "Köy",
+    "riders_label": "Sürücü Sayısı"
+  },
+  "road": {
+    "title": "Yol",
+    "body": "Otoyol değil. Paralı yol değil. Dağların arasında unutulmuş şeritler, sabahın dördünde kıyı bir köyün ıslak asfaltı, hiçbir kartpostalın satmadığı bir manzaraya açılan çakıl yol."
+  },
+  "machine": {
+    "title": "Makine",
+    "body": "Bir Kawasaki Vulcan S — gösterişten arınmış, deriye bürünmüş. Yan çantalar. Siyah depo. Bağırmayan bir motosiklet. O sadece yoluna devam eder.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium deri yan çantalar",
+    "spec_3": "Uzun ufuk için yapılmış"
+  },
+  "experience": {
+    "title": "Deneyim",
+    "body": "Özgürlük bir slogan değildir. Bir köy daha yetecek depo dolusudur. Kardeşlik bir dağ geçidinde sana kahve uzatan bir yabancıdır. Dönüşüm eve döndüğünde valizinde hiç olmayan şeydir.",
+    "line_1": "Alp geçitlerinde yalnızlık.",
+    "line_2": "Sınırsız ateşlerde kardeşlik.",
+    "line_3": "Kimsenin filme almadığı saklı Avrupa."
+  },
+  "berlin": {
+    "title": "Berlin'den İstanbul'a",
+    "from": "Brandenburg Kapısı",
+    "to": "Ayasofya",
+    "body": "İki şehir. Tek bir yay. Aralarında bütün bir kıta — ve hiç tanışmadığın her kendi versiyonun."
+  },
+  "route_section": {
+    "eyebrow": "Dört Bölüm",
+    "title": "Bir Kıta. Dört Hareket.",
+    "subtitle": "Bir fazı seç ve bölüme gir.",
+    "view_full": "Tüm rotayı gör"
+  },
+  "phases": {
+    "phase1": { "title": "Kuzey Avrupa / Baltıklar / İskandinavya", "days": "Gün 1–30", "km": "≈5.800 km" },
+    "phase2": { "title": "Batı Avrupa Döngüsü", "days": "Gün 31–60", "km": "≈5.800 km" },
+    "phase3": { "title": "Alp / Akdeniz Koridoru", "days": "Gün 61–90", "km": "≈6.500 km" },
+    "phase4": { "title": "Balkanlar & Doğu Avrupa Derin Dalış", "days": "Gün 91–120", "km": "≈6.200 km" }
+  },
+  "gallery_section": {
+    "eyebrow": "Sahadan Notlar",
+    "title": "Yoldan Kareler",
+    "subtitle": "Dron çizgileri, ıslak asfalt, saklı köyler.",
+    "view_all": "Galeriyi aç"
+  },
+  "community": {
+    "eyebrow": "Bizimle Sür",
+    "title": "Konvoya Katıl",
+    "subtitle": "Bu seferi taşıyan sürücüler arasına adını yaz. Yağmur ve motor yağı kokan mektuplar gönderiyoruz.",
+    "email_placeholder": "senin@email.com",
+    "name_placeholder": "Adın (opsiyonel)",
+    "city_placeholder": "Şehrin (opsiyonel)",
+    "message_placeholder": "İstersen bir satır",
+    "submit": "Konvoya katıl",
+    "submitting": "Gönderiliyor…",
+    "thanks": "Aileye hoş geldin. Yakında posta kutunu kontrol et.",
+    "error": "Bir şeyler ters gitti. Tekrar dene.",
+    "social_title": "Yolculuğu takip et",
+    "social_body": "Yoldan günlük parçalar Instagram, Facebook, TikTok, YouTube'da.",
+    "meetup_title": "Sefer Takvimi",
+    "meetup_body": "Rota üzerindeki buluşma noktaları tarihler netleştikçe burada görünecek.",
+    "meetup_coming": "Tarihler yakında"
+  },
+  "story": {
+    "eyebrow": "Hikaye",
+    "title": "Bir sürücü. Bir makine. Bir kıta.",
+    "rider_title": "Sürücü",
+    "rider_body": "Siyah deri. Ağır botlar. Bir yüzden fazlasını gizleyen bir kask.\nInfluencer değil. Turist değil.\nUzun yolların, uykusuz gecelerin, disiplinin ve hareket etme zorunluluğunun şekillendirdiği bir sürücü.\n\nBir kısmı cyber zihin. Bir kısmı göçebe ruh.\nSistemleri, sessizliği ve fırtınaları aynı anda anlayan biri.\nSürücü, bir haritaya bakıp 'rutinden fazlası olmalı' diyen herkesi temsil eder.",
+    "machine_title": "Makine",
+    "machine_body": "Bir Kawasaki Vulcan S; deri yan çantalar, yol tozu ve geçilen her sınırdan hikayelerle donanmış.\nMinimal. Güvenilir. Tavizsiz, ham.\nDağ virajları, sanayi arka yolları, sahil otoyolları ve evden uzakta gece yarısı yakıt durakları için yapılmış.\n\nYoldaki en gürültülü makine değil. Sadece asla ortaya çıkmaktan vazgeçmeyen.",
+    "mission_title": "Misyon",
+    "mission_body": "120 gün boyunca Avrupa'yı katetmek.\nUnutulmuş yerleri, gizli kültürleri, gerçek insanları ve algoritmaların ve turist broşürlerinin ötesinde var olan atmosferi belgelemek.\n\nSabahın beşindeki fırıncıların, soğuk limanlardaki balıkçıların, terkedilmiş askeri yolların, alp sislerinin, neon ışıklı yakıt istasyonlarının ve aynı dili konuşmadan gerçekleşen sohbetlerin Avrupa'sını yakalamak.\n\nBu yolculuk; hikaye anlatımını, sinematografiyi, mühendislik zihniyetini ve iki teker üzerindeki özgürlük felsefesini bir araya getirir.",
+    "philosophy_title": "Felsefe",
+    "philosophy_body": "Özgürlük kaçış değildir.\nÖzgürlük, kendi yönün üzerindeki kontroldür.\n\nHer kilometre kazanılır.\nYolun her aşaması sürücüyü değiştirir.\nFarklı ülkeler. Farklı diller. Aynı motor sesi."
+  },
+  "footer": {
+    "tagline": "Aynı rüzgar. Aynı yol. Tek bir aile.",
+    "follow": "Takip et",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Tüm hakları saklıdır.",
+    "language": "Dil"
+  },
+  "common": { "learn_more": "Daha fazla", "back": "Geri", "of": "/", "to": "→" }
+}

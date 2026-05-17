@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Home",
+    "route": "Percorso",
+    "gallery": "Galleria",
+    "community": "Community",
+    "story": "Storia",
+    "support": "Sostieni"
+  },
+  "hero": {
+    "badge": "Spedizione Continentale di 120 Giorni",
+    "title": "120 Giorni in Europa",
+    "subtitle": "Un viaggio. Migliaia di chilometri. Storie senza fine.",
+    "line": "Da Berlino a Istanbul. Dall'asfalto alla leggenda.",
+    "cta_explore": "Esplora il percorso",
+    "cta_join": "Unisciti alla spedizione",
+    "cta_watch": "Guarda il viaggio",
+    "scroll": "Scorri"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Non è un viaggio. È un continente scritto in carburante e silenzio.",
+    "body": "Quattro fasi. Ventisei paesi. Settantadue grandi città. Migliaia di villaggi che nessuna mappa ricorda. Un pilota. Una Kawasaki Vulcan S. Centoventi giorni."
+  },
+  "support": {
+    "badge": "Questa spedizione non esiste ancora",
+    "title": "Diventa parte del viaggio",
+    "kicker": "Il motore è freddo. Tu sei la scintilla.",
+    "lead": "Asphalt Odyssey è un sogno in attesa di essere acceso. Senza persone come te, il motore non si avvia mai.",
+    "body": "Ogni chilometro di questa spedizione di 120 giorni in più di 25 paesi dipende da chi ci crede. Niente sponsor. Niente accordi TV. Solo tu. Il tuo sostegno riempie il serbatoio, ripara la macchina, nutre il pilota e mette la telecamera nel posto giusto al momento giusto.",
+    "cta_donate": "Alimenta la spedizione",
+    "cta_share": "Condividi la missione",
+    "why_title": "Dove va il tuo sostegno",
+    "why_1": "Carburante e traghetti in 26 paesi",
+    "why_2": "Manutenzione, gomme, olio, ricambi",
+    "why_3": "Camere, droni, attrezzatura documentaristica",
+    "why_4": "Alloggio in villaggi che Google non conosce",
+    "status": "Stato: pre-lancio — raccolta aperta.",
+    "tagline": "Stesso vento. Stessa strada. Una famiglia."
+  },
+  "numbers": {
+    "eyebrow": "La scala",
+    "days_label": "Giorni di guida",
+    "km_label": "Chilometri",
+    "cities_label": "Grandi città",
+    "countries_label": "Paesi",
+    "villages_label": "Villaggi",
+    "riders_label": "Piloti a bordo"
+  },
+  "road": {
+    "title": "La Strada",
+    "body": "Non l'autostrada. Non i pedaggi. I nastri dimenticati tra le montagne, l'asfalto bagnato di un villaggio costiero alle quattro del mattino, la ghiaia che cede a un panorama che nessuna cartolina ha mai venduto."
+  },
+  "machine": {
+    "title": "La Macchina",
+    "body": "Una Kawasaki Vulcan S — spogliata dell'inutile, vestita di pelle. Borse laterali. Serbatoio nero. Una moto che non grida. Continua e basta.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Borse laterali in pelle premium",
+    "spec_3": "Costruita per il lungo orizzonte"
+  },
+  "experience": {
+    "title": "L'Esperienza",
+    "body": "La libertà non è uno slogan. È un serbatoio che dura un villaggio in più. La fratellanza è uno sconosciuto che ti versa un caffè su un passo. La trasformazione è ciò che torna a casa con te senza essere stato preparato.",
+    "line_1": "Solitudine sui passi alpini.",
+    "line_2": "Fratellanza accanto a fuochi senza confine.",
+    "line_3": "L'Europa nascosta che nessuno filma."
+  },
+  "berlin": {
+    "title": "Da Berlino a Istanbul",
+    "from": "Porta di Brandeburgo",
+    "to": "Santa Sofia",
+    "body": "Due città. Un arco. In mezzo, l'intero continente — e ogni versione di te che non hai mai incontrato."
+  },
+  "route_section": {
+    "eyebrow": "I quattro capitoli",
+    "title": "Un continente. Quattro movimenti.",
+    "subtitle": "Scegli una fase per entrare nel capitolo.",
+    "view_full": "Vedi il percorso completo"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Nord Europa / Baltici / Scandinavia",
+      "days": "Giorni 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Anello Europa Occidentale",
+      "days": "Giorni 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Corridoio Alpino / Mediterraneo",
+      "days": "Giorni 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balcani & Europa Orientale",
+      "days": "Giorni 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Appunti dal campo",
+    "title": "Immagini dalla strada",
+    "subtitle": "Linee di drone, asfalto bagnato, villaggi nascosti.",
+    "view_all": "Apri la galleria"
+  },
+  "community": {
+    "eyebrow": "Cavalca con noi",
+    "title": "Unisciti al convoglio",
+    "subtitle": "Aggiungi il tuo nome ai piloti che portano avanti questa spedizione. Scriviamo lettere che sanno di pioggia e olio motore.",
+    "email_placeholder": "tu@email.com",
+    "name_placeholder": "Il tuo nome (facoltativo)",
+    "city_placeholder": "La tua città (facoltativo)",
+    "message_placeholder": "Una riga, se vuoi",
+    "submit": "Unisciti al convoglio",
+    "submitting": "Invio…",
+    "thanks": "Benvenuto in famiglia. Controlla la posta presto.",
+    "error": "Qualcosa è andato storto. Riprova.",
+    "social_title": "Segui il viaggio",
+    "social_body": "Frammenti quotidiani su Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Calendario della spedizione",
+    "meetup_body": "I punti di incontro appariranno qui quando le date saranno fissate.",
+    "meetup_coming": "Date in arrivo"
+  },
+  "story": {
+    "eyebrow": "La storia",
+    "title": "Un pilota. Una macchina. Un continente.",
+    "rider_title": "Il Pilota",
+    "rider_body": "Pelle nera. Un volto mai mostrato del tutto. Non un marchio — una presenza. Il pilota è quella parte di te che vuole andare e non ha mai chiesto permesso.",
+    "machine_title": "La Macchina",
+    "machine_body": "Una Kawasaki Vulcan S con borse in pelle. Silenziosa per i villaggi, forte per le montagne.",
+    "mission_title": "La Missione",
+    "mission_body": "Filmare, scrivere, guidare — riportare l'Europa che vive fuori dall'autostrada. Quella dei panettieri alle cinque, dei pastori a 3.000 metri, dei fari inghiottiti dalla nebbia.",
+    "philosophy_title": "La Filosofia",
+    "philosophy_body": "La libertà non è fuga.\nLa libertà è controllo della propria direzione.\n\nOgni chilometro si guadagna.\nOgni fase della strada cambia il pilota.\nPaesi diversi. Lingue diverse. Stesso suono di motore."
+  },
+  "footer": {
+    "tagline": "Stesso vento. Stessa strada. Una famiglia.",
+    "follow": "Segui",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Tutti i diritti riservati.",
+    "language": "Lingua"
+  },
+  "common": {
+    "learn_more": "Scopri di più",
+    "back": "Indietro",
+    "of": "di",
+    "to": "a"
+  }
+}

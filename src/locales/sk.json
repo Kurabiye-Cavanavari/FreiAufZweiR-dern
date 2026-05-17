@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Domov",
+    "route": "Trasa",
+    "gallery": "Galéria",
+    "community": "Komunita",
+    "story": "Príbeh",
+    "support": "Podporiť"
+  },
+  "hero": {
+    "badge": "120-dňová Kontinentálna Expedícia",
+    "title": "120 Dní Tour Európou",
+    "subtitle": "Jedna cesta. Tisíce kilometrov. Nespočet príbehov.",
+    "line": "Z Berlína do Istanbulu. Z asfaltu do legendy.",
+    "cta_explore": "Preskúmať trasu",
+    "cta_join": "Pripoj sa k expedícii",
+    "cta_watch": "Pozri cestu",
+    "scroll": "Posunúť"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Toto nie je výlet. Toto je kontinent písaný palivom a tichom.",
+    "body": "Štyri fázy. Dvadsaťšesť krajín. Sedemdesiatdva veľkých miest. Tisíce dedín, ktoré žiadna mapa nepozná. Jeden jazdec. Jedna Kawasaki Vulcan S. Sto dvadsať dní."
+  },
+  "support": {
+    "badge": "Táto expedícia ešte neexistuje",
+    "title": "Staň sa súčasťou cesty",
+    "kicker": "Motor je studený. Ty si iskra.",
+    "lead": "Asphalt Odyssey je sen čakajúci na zapálenie. Bez ľudí ako ty motor nikdy nenaštartuje.",
+    "body": "Každý kilometer tejto 120-dňovej expedície cez viac ako 25 krajín závisí od tých, ktorí veria. Žiadni sponzori. Žiadna TV zmluva. Iba ty. Tvoja podpora napĺňa nádrž, opravuje stroj, kŕmi jazdca a stavia kameru na správne miesto v správny moment.",
+    "cta_donate": "Daj expedícii palivo",
+    "cta_share": "Zdieľať misiu",
+    "why_title": "Kam ide tvoja podpora",
+    "why_1": "Palivo a trajekty v 26 krajinách",
+    "why_2": "Údržba, pneumatiky, olej, diely",
+    "why_3": "Kamery, drony, dokumentárna technika",
+    "why_4": "Ubytovanie v dedinách, ktoré Google nepozná",
+    "status": "Stav: pred štartom — zbierka otvorená.",
+    "tagline": "Rovnaký vietor. Rovnaká cesta. Jedna rodina."
+  },
+  "numbers": {
+    "eyebrow": "Mierka",
+    "days_label": "Dni jazdy",
+    "km_label": "Kilometre",
+    "cities_label": "Veľké mestá",
+    "countries_label": "Krajiny",
+    "villages_label": "Dediny",
+    "riders_label": "Jazdci na palube"
+  },
+  "road": {
+    "title": "Cesta",
+    "body": "Nie diaľnica. Nie mýto. Zabudnuté stuhy medzi horami, mokrý asfalt prímorskej dediny o štvrtej ráno, štrk ustupujúci výhľadu, ktorý nikdy nepredala pohľadnica."
+  },
+  "machine": {
+    "title": "Stroj",
+    "body": "Kawasaki Vulcan S — bez ozdôb, oblečená v koži. Bočné brašne. Čierna nádrž. Motorka, ktorá nekričí. Jednoducho ide ďalej.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Prémiové kožené bočné brašne",
+    "spec_3": "Postavená pre dlhý horizont"
+  },
+  "experience": {
+    "title": "Zážitok",
+    "body": "Sloboda nie je heslo. Je to nádrž na ešte jednu dedinu. Bratstvo je cudzinec, čo ti leje kávu na sedle. Premena je to, čo si privezieš domov, hoci si to nezabalil.",
+    "line_1": "Samota na alpských sedlách.",
+    "line_2": "Bratstvo pri ohňoch bez hraníc.",
+    "line_3": "Skrytá Európa, ktorú nikto nefilmuje."
+  },
+  "berlin": {
+    "title": "Z Berlína do Istanbulu",
+    "from": "Brandenburská brána",
+    "to": "Hagia Sofia",
+    "body": "Dve mestá. Jeden oblúk. Medzi nimi celý kontinent — a každá verzia teba, ktorú si nikdy nestretol."
+  },
+  "route_section": {
+    "eyebrow": "Štyri kapitoly",
+    "title": "Jeden kontinent. Štyri pohyby.",
+    "subtitle": "Vyber fázu a vstúp do kapitoly.",
+    "view_full": "Pozri celú trasu"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Severná Európa / Pobaltie / Škandinávia",
+      "days": "Dni 1–30",
+      "km": "≈5 800 km"
+    },
+    "phase2": {
+      "title": "Slučka západnej Európy",
+      "days": "Dni 31–60",
+      "km": "≈5 800 km"
+    },
+    "phase3": {
+      "title": "Alpský / Stredomorský koridor",
+      "days": "Dni 61–90",
+      "km": "≈6 500 km"
+    },
+    "phase4": {
+      "title": "Balkán a východná Európa",
+      "days": "Dni 91–120",
+      "km": "≈6 200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Poľné poznámky",
+    "title": "Zábery z cesty",
+    "subtitle": "Línie z dronu, mokrý asfalt, skryté dediny.",
+    "view_all": "Otvoriť galériu"
+  },
+  "community": {
+    "eyebrow": "Choď s nami",
+    "title": "Pripoj sa ku kolóne",
+    "subtitle": "Pripíš svoje meno medzi jazdcov, ktorí túto expedíciu nesú. Posielame listy voňajúce dažďom a motorovým olejom.",
+    "email_placeholder": "tvoj@email.sk",
+    "name_placeholder": "Tvoje meno (voliteľné)",
+    "city_placeholder": "Tvoje mesto (voliteľné)",
+    "message_placeholder": "Riadok, ak chceš",
+    "submit": "Pripoj sa ku kolóne",
+    "submitting": "Odosielam…",
+    "thanks": "Vitaj v rodine. Čoskoro skontroluj schránku.",
+    "error": "Niečo zlyhalo. Skús znova.",
+    "social_title": "Sleduj cestu",
+    "social_body": "Denné útržky na Instagrame, Facebooku, TikToku, YouTube.",
+    "meetup_title": "Kalendár expedície",
+    "meetup_body": "Stretnutia sa zobrazia, keď budú dátumy.",
+    "meetup_coming": "Termíny čoskoro"
+  },
+  "story": {
+    "eyebrow": "Príbeh",
+    "title": "Jazdec. Stroj. Kontinent.",
+    "rider_title": "Jazdec",
+    "rider_body": "Čierna koža. Tvár nikdy úplne odhalená. Nie značka — prítomnosť. Jazdec je tá časť teba, ktorá chce odísť a nikdy sa nepýtala.",
+    "machine_title": "Stroj",
+    "machine_body": "Kawasaki Vulcan S s koženými brašňami. Tichá pre dediny, silná pre hory.",
+    "mission_title": "Misia",
+    "mission_body": "Filmovať, písať, jazdiť — priniesť späť Európu, ktorá žije mimo diaľnice. Pekárov o piatej, pastierov v 3000 m, svetlomety pohltené hmlou.",
+    "philosophy_title": "Filozofia",
+    "philosophy_body": "Sloboda nie je útek.\nSloboda je kontrola nad vlastným smerom.\n\nKaždý kilometer si treba zaslúžiť.\nKaždá fáza cesty mení jazdca.\nIné krajiny. Iné jazyky. Rovnaký zvuk motora."
+  },
+  "footer": {
+    "tagline": "Rovnaký vietor. Rovnaká cesta. Jedna rodina.",
+    "follow": "Sledovať",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Všetky práva vyhradené.",
+    "language": "Jazyk"
+  },
+  "common": {
+    "learn_more": "Viac",
+    "back": "Späť",
+    "of": "/",
+    "to": "→"
+  }
+}

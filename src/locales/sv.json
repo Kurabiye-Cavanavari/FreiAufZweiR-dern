@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Hem",
+    "route": "Rutt",
+    "gallery": "Galleri",
+    "community": "Gemenskap",
+    "story": "Berättelse",
+    "support": "Stötta"
+  },
+  "hero": {
+    "badge": "120-dagars Kontinental Expedition",
+    "title": "120 Dagar Europa-Tur",
+    "subtitle": "En resa. Tusentals kilometer. Otaliga berättelser.",
+    "line": "Från Berlin till Istanbul. Från asfalt till legend.",
+    "cta_explore": "Utforska rutten",
+    "cta_join": "Var med på expeditionen",
+    "cta_watch": "Se resan",
+    "scroll": "Skrolla"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Detta är ingen resa. Det är en kontinent skriven i bränsle och tystnad.",
+    "body": "Fyra faser. Tjugosex länder. Sjuttiotvå storstäder. Tusentals byar som ingen karta minns. En förare. En Kawasaki Vulcan S. Etthundratjugo dagar."
+  },
+  "support": {
+    "badge": "Den här expeditionen finns inte ännu",
+    "title": "Bli en del av resan",
+    "kicker": "Motorn är kall. Du är gnistan.",
+    "lead": "Asphalt Odyssey är en dröm som väntar på att tändas. Utan människor som du startar motorn aldrig.",
+    "body": "Varje kilometer av denna 120 dagar långa expedition genom mer än 25 länder hänger på de som tror. Inga sponsorer. Inget tv-avtal. Bara du. Ditt stöd fyller tanken, lagar maskinen, matar föraren och placerar kameran på rätt plats vid rätt ögonblick.",
+    "cta_donate": "Ge expeditionen bränsle",
+    "cta_share": "Dela uppdraget",
+    "why_title": "Vart ditt stöd går",
+    "why_1": "Bränsle & färjor i 26 länder",
+    "why_2": "Service, däck, olja, delar",
+    "why_3": "Kameror, drönare, dokumentärutrustning",
+    "why_4": "Logi i byar Google inte känner",
+    "status": "Status: pre-launch — insamling öppen.",
+    "tagline": "Samma vind. Samma väg. En familj."
+  },
+  "numbers": {
+    "eyebrow": "Skalan",
+    "days_label": "Köruppdagar",
+    "km_label": "Kilometer",
+    "cities_label": "Storstäder",
+    "countries_label": "Länder",
+    "villages_label": "Byar",
+    "riders_label": "Förare ombord"
+  },
+  "road": {
+    "title": "Vägen",
+    "body": "Inte motorvägen. Inte tullarna. De glömda banden mellan bergen, den våta asfalten i en kustby klockan fyra, gruset som ger vika för en utsikt inget vykort sålde."
+  },
+  "machine": {
+    "title": "Maskinen",
+    "body": "En Kawasaki Vulcan S — utan utsmyckning, klädd i läder. Sidoväskor. Svart tank. En motorcykel som inte skriker. Den bara fortsätter.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium läder-sidoväskor",
+    "spec_3": "Byggd för den långa horisonten"
+  },
+  "experience": {
+    "title": "Upplevelsen",
+    "body": "Frihet är ingen slogan. Det är en tank som räcker en by till. Broderskap är en främling som häller kaffe på ett bergspass. Förvandling är det du tar hem som du aldrig packade.",
+    "line_1": "Ensamhet på alpens pass.",
+    "line_2": "Broderskap vid gränslösa eldar.",
+    "line_3": "Det dolda Europa som ingen filmar."
+  },
+  "berlin": {
+    "title": "Berlin till Istanbul",
+    "from": "Brandenburger Tor",
+    "to": "Hagia Sofia",
+    "body": "Två städer. En båge. Mellan dem hela kontinenten — och varje version av dig själv du aldrig mött."
+  },
+  "route_section": {
+    "eyebrow": "De fyra kapitlen",
+    "title": "En kontinent. Fyra rörelser.",
+    "subtitle": "Välj en fas för att öppna kapitlet.",
+    "view_full": "Se hela rutten"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Nordeuropa / Baltikum / Skandinavien",
+      "days": "Dag 1–30",
+      "km": "≈5 800 km"
+    },
+    "phase2": {
+      "title": "Västeuropa-slingan",
+      "days": "Dag 31–60",
+      "km": "≈5 800 km"
+    },
+    "phase3": {
+      "title": "Alpin / Medelhavskorridor",
+      "days": "Dag 61–90",
+      "km": "≈6 500 km"
+    },
+    "phase4": {
+      "title": "Balkan & Östeuropa",
+      "days": "Dag 91–120",
+      "km": "≈6 200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Fältanteckningar",
+    "title": "Bilder från vägen",
+    "subtitle": "Drönarlinjer, våt asfalt, dolda byar.",
+    "view_all": "Öppna galleriet"
+  },
+  "community": {
+    "eyebrow": "Kör med oss",
+    "title": "Anslut till konvojen",
+    "subtitle": "Skriv ditt namn bland förarna som bär denna expedition. Vi skickar brev som doftar regn och motorolja.",
+    "email_placeholder": "din@email.se",
+    "name_placeholder": "Ditt namn (frivilligt)",
+    "city_placeholder": "Din stad (frivilligt)",
+    "message_placeholder": "En rad, om du vill",
+    "submit": "Gå med i konvojen",
+    "submitting": "Skickar…",
+    "thanks": "Välkommen till familjen. Kolla inkorgen snart.",
+    "error": "Något gick fel. Försök igen.",
+    "social_title": "Följ resan",
+    "social_body": "Dagliga fragment på Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Expeditionskalender",
+    "meetup_body": "Mötespunkter dyker upp här när datum är klara.",
+    "meetup_coming": "Datum kommer"
+  },
+  "story": {
+    "eyebrow": "Berättelsen",
+    "title": "En förare. En maskin. En kontinent.",
+    "rider_title": "Föraren",
+    "rider_body": "Svart läder. Ett ansikte som aldrig visas helt. Inte ett varumärke — en närvaro. Föraren är den del av dig som vill iväg och aldrig bad om lov.",
+    "machine_title": "Maskinen",
+    "machine_body": "En Kawasaki Vulcan S med läder-sidoväskor. Tyst nog för byar, stark nog för berg.",
+    "mission_title": "Uppdraget",
+    "mission_body": "Att filma, skriva, köra — att ta hem Europa som lever utanför motorvägen. Bagarnas Europa kl fem, herdarnas på 3 000 meter, strålkastarnas som dimman slukar.",
+    "philosophy_title": "Filosofin",
+    "philosophy_body": "Frihet är ingen flykt.\nFrihet är kontroll över din egen riktning.\n\nVarje kilometer förtjänas.\nVarje fas av vägen förändrar föraren.\nAndra länder. Andra språk. Samma motorljud."
+  },
+  "footer": {
+    "tagline": "Samma vind. Samma väg. En familj.",
+    "follow": "Följ",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Alla rättigheter förbehållna.",
+    "language": "Språk"
+  },
+  "common": {
+    "learn_more": "Mer",
+    "back": "Tillbaka",
+    "of": "av",
+    "to": "till"
+  }
+}

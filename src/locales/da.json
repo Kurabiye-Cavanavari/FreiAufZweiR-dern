@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Hjem",
+    "route": "Rute",
+    "gallery": "Galleri",
+    "community": "Fællesskab",
+    "story": "Historie",
+    "support": "Støt"
+  },
+  "hero": {
+    "badge": "120-dages Kontinental Ekspedition",
+    "title": "120 Dage Europa-Tur",
+    "subtitle": "Én rejse. Tusinder af kilometer. Utallige historier.",
+    "line": "Fra Berlin til Istanbul. Fra asfalt til legende.",
+    "cta_explore": "Udforsk ruten",
+    "cta_join": "Vær med på ekspeditionen",
+    "cta_watch": "Se rejsen",
+    "scroll": "Rul"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Det er ikke en tur. Det er et kontinent, skrevet i brændstof og stilhed.",
+    "body": "Fire faser. Seksogtyve lande. Tooghalvfjerds storbyer. Tusinder af landsbyer, intet kort husker. Én rytter. Én Kawasaki Vulcan S. Ethundredetyve dage."
+  },
+  "support": {
+    "badge": "Denne ekspedition findes endnu ikke",
+    "title": "Bliv en del af rejsen",
+    "kicker": "Motoren er kold. Du er gnisten.",
+    "lead": "Asphalt Odyssey er en drøm, der venter på at blive tændt. Uden folk som dig starter motoren aldrig.",
+    "body": "Hver kilometer af denne 120-dages ekspedition gennem mere end 25 lande afhænger af dem, der tror på den. Ingen sponsorer. Ingen tv-aftale. Kun dig. Din støtte fylder tanken, reparerer maskinen, fodrer rytteren og placerer kameraet det rette sted på det rette tidspunkt.",
+    "cta_donate": "Giv ekspeditionen brændstof",
+    "cta_share": "Del missionen",
+    "why_title": "Hvor din støtte går hen",
+    "why_1": "Brændstof & færger i 26 lande",
+    "why_2": "Vedligehold, dæk, olie, dele",
+    "why_3": "Kameraer, droner, dokumentarudstyr",
+    "why_4": "Logi i landsbyer Google ikke kender",
+    "status": "Status: pre-launch — indsamling åben.",
+    "tagline": "Samme vind. Samme vej. Én familie."
+  },
+  "numbers": {
+    "eyebrow": "Skalaen",
+    "days_label": "Køredage",
+    "km_label": "Kilometer",
+    "cities_label": "Storbyer",
+    "countries_label": "Lande",
+    "villages_label": "Landsbyer",
+    "riders_label": "Ryttere ombord"
+  },
+  "road": {
+    "title": "Vejen",
+    "body": "Ikke motorvejen. Ikke betalingsvejene. De glemte bånd mellem bjergene, det våde asfalt i en kystby klokken fire om morgenen, gruset der viger for en udsigt, intet postkort solgte."
+  },
+  "machine": {
+    "title": "Maskinen",
+    "body": "En Kawasaki Vulcan S — uden pynt, klædt i læder. Sidetasker. Sort tank. En motorcykel der ikke råber. Den kører bare videre.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium læder-sidetasker",
+    "spec_3": "Bygget til den lange horisont"
+  },
+  "experience": {
+    "title": "Oplevelsen",
+    "body": "Frihed er ikke et slogan. Det er en tank, der rækker til én landsby mere. Broderskab er en fremmed, der hælder kaffe på et bjergpas. Forvandling er det, du tager hjem, som du aldrig pakkede.",
+    "line_1": "Ensomhed på alpepas.",
+    "line_2": "Broderskab ved grænseløse bål.",
+    "line_3": "Det skjulte Europa, ingen filmer."
+  },
+  "berlin": {
+    "title": "Berlin til Istanbul",
+    "from": "Brandenburger Tor",
+    "to": "Hagia Sophia",
+    "body": "To byer. Én bue. Imellem dem hele kontinentet — og hver version af dig selv, du aldrig har mødt."
+  },
+  "route_section": {
+    "eyebrow": "De fire kapitler",
+    "title": "Ét kontinent. Fire bevægelser.",
+    "subtitle": "Vælg en fase for at åbne kapitlet.",
+    "view_full": "Se hele ruten"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Nordeuropa / Baltikum / Skandinavien",
+      "days": "Dag 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Vesteuropa-løkken",
+      "days": "Dag 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Alpin / Middelhavskorridor",
+      "days": "Dag 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balkan & Østeuropa",
+      "days": "Dag 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Feltnoter",
+    "title": "Billeder fra vejen",
+    "subtitle": "Dronelinjer, vådt asfalt, skjulte landsbyer.",
+    "view_all": "Åbn galleriet"
+  },
+  "community": {
+    "eyebrow": "Kør med os",
+    "title": "Slut dig til konvojen",
+    "subtitle": "Skriv dit navn blandt rytterne, der bærer denne ekspedition. Vi skriver breve, der dufter af regn og motorolie.",
+    "email_placeholder": "din@email.com",
+    "name_placeholder": "Dit navn (valgfrit)",
+    "city_placeholder": "Din by (valgfrit)",
+    "message_placeholder": "En linje, hvis du vil",
+    "submit": "Bliv en del af konvojen",
+    "submitting": "Sender…",
+    "thanks": "Velkommen i familien. Tjek din indbakke snart.",
+    "error": "Noget gik galt. Prøv igen.",
+    "social_title": "Følg rejsen",
+    "social_body": "Daglige fragmenter på Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Ekspeditionskalender",
+    "meetup_body": "Mødepunkter dukker op her, når datoer er fastlagt.",
+    "meetup_coming": "Datoer kommer snart"
+  },
+  "story": {
+    "eyebrow": "Historien",
+    "title": "En rytter. En maskine. Et kontinent.",
+    "rider_title": "Rytteren",
+    "rider_body": "Sort læder. Et ansigt der aldrig vises helt. Ikke et brand — en tilstedeværelse. Rytteren er den del af dig, der vil af sted og aldrig bad om lov.",
+    "machine_title": "Maskinen",
+    "machine_body": "En Kawasaki Vulcan S med læder-sidetasker. Stille nok til landsbyer, stærk nok til bjerge.",
+    "mission_title": "Missionen",
+    "mission_body": "At filme, at skrive, at køre — at bringe Europa tilbage, der lever uden for motorvejen. Bagernes Europa kl. fem, hyrdernes på 3.000 meter, forlygternes slugt af tåge.",
+    "philosophy_title": "Filosofien",
+    "philosophy_body": "Frihed er ikke flugt.\nFrihed er kontrol over din egen retning.\n\nHver kilometer fortjenes.\nHver fase af vejen forandrer rytteren.\nAndre lande. Andre sprog. Samme motorlyd."
+  },
+  "footer": {
+    "tagline": "Samme vind. Samme vej. Én familie.",
+    "follow": "Følg",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Alle rettigheder forbeholdes.",
+    "language": "Sprog"
+  },
+  "common": {
+    "learn_more": "Mere",
+    "back": "Tilbage",
+    "of": "af",
+    "to": "til"
+  }
+}

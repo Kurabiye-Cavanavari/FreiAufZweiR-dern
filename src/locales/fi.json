@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Etusivu",
+    "route": "Reitti",
+    "gallery": "Galleria",
+    "community": "Yhteisö",
+    "story": "Tarina",
+    "support": "Tue"
+  },
+  "hero": {
+    "badge": "120 päivän Mantereen Tutkimusmatka",
+    "title": "120 päivää Eurooppaa",
+    "subtitle": "Yksi matka. Tuhansia kilometrejä. Lukematon määrä tarinoita.",
+    "line": "Berliinistä Istanbuliin. Asfaltista legendaksi.",
+    "cta_explore": "Tutki reittiä",
+    "cta_join": "Liity matkaan",
+    "cta_watch": "Katso matka",
+    "scroll": "Vieritä"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Tämä ei ole matka. Tämä on manner, kirjoitettu polttoaineella ja hiljaisuudella.",
+    "body": "Neljä vaihetta. Kaksikymmentäkuusi maata. Seitsemänkymmentäkaksi suurta kaupunkia. Tuhansia kyliä, joita yksikään kartta ei muista. Yksi ratsastaja. Yksi Kawasaki Vulcan S. Sata kaksikymmentä päivää."
+  },
+  "support": {
+    "badge": "Tätä tutkimusmatkaa ei ole vielä olemassa",
+    "title": "Tule osaksi matkaa",
+    "kicker": "Moottori on kylmä. Sinä olet kipinä.",
+    "lead": "Asphalt Odyssey on unelma, joka odottaa sytyttäjäänsä. Ilman sinun kaltaisia ihmisiä moottori ei käynnisty koskaan.",
+    "body": "Jokainen kilometri tästä 120 päivän matkasta yli 25 maan halki riippuu niistä, jotka uskovat. Ei sponsoreita. Ei tv-sopimusta. Vain sinä. Tukesi täyttää tankin, korjaa koneen, ruokkii ratsastajan ja asettaa kameran oikeaan paikkaan oikealla hetkellä.",
+    "cta_donate": "Anna polttoainetta matkaan",
+    "cta_share": "Jaa missio",
+    "why_title": "Mihin tukesi menee",
+    "why_1": "Polttoaine ja lautat 26 maassa",
+    "why_2": "Huolto, renkaat, öljy, osat",
+    "why_3": "Kamerat, dronet, dokumentaarinen kalusto",
+    "why_4": "Majoitus kylissä, joita Google ei tunne",
+    "status": "Tila: ennen julkaisua — varainkeruu auki.",
+    "tagline": "Sama tuuli. Sama tie. Yksi perhe."
+  },
+  "numbers": {
+    "eyebrow": "Mittakaava",
+    "days_label": "Ajopäivät",
+    "km_label": "Kilometrit",
+    "cities_label": "Suurkaupungit",
+    "countries_label": "Maat",
+    "villages_label": "Kylät",
+    "riders_label": "Ratsastajat mukana"
+  },
+  "road": {
+    "title": "Tie",
+    "body": "Ei moottoritietä. Ei maksuja. Unohdetut nauhat vuorten välissä, märkä asfaltti rannikkokylässä neljältä aamuyöstä, sora joka antaa tien näkymälle, jota mikään postikortti ei myynyt."
+  },
+  "machine": {
+    "title": "Kone",
+    "body": "Kawasaki Vulcan S — riisuttu turhasta, puettu nahkaan. Sivulaukut. Musta tankki. Moottoripyörä joka ei huuda. Se vain jatkaa.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium-nahkasivulaukut",
+    "spec_3": "Rakennettu pitkälle horisontille"
+  },
+  "experience": {
+    "title": "Kokemus",
+    "body": "Vapaus ei ole iskulause. Se on tankki, joka kestää yhden kylän lisää. Veljeys on tuntematon, joka kaataa kahvia vuoristosolassa. Muutos on se, minkä tuot kotiin pakkaamatta.",
+    "line_1": "Yksinäisyys alppisoilla.",
+    "line_2": "Veljeys rajattomien tulien äärellä.",
+    "line_3": "Piilossa oleva Eurooppa, jota kukaan ei kuvaa."
+  },
+  "berlin": {
+    "title": "Berliinistä Istanbuliin",
+    "from": "Brandenburgin portti",
+    "to": "Hagia Sofia",
+    "body": "Kaksi kaupunkia. Yksi kaari. Niiden välissä koko manner — ja jokainen versio sinusta, jota et ole tavannut."
+  },
+  "route_section": {
+    "eyebrow": "Neljä lukua",
+    "title": "Yksi manner. Neljä liikettä.",
+    "subtitle": "Valitse vaihe astuaksesi sisään.",
+    "view_full": "Näe koko reitti"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Pohjois-Eurooppa / Baltia / Skandinavia",
+      "days": "Päivät 1–30",
+      "km": "≈5 800 km"
+    },
+    "phase2": {
+      "title": "Länsi-Euroopan silmukka",
+      "days": "Päivät 31–60",
+      "km": "≈5 800 km"
+    },
+    "phase3": {
+      "title": "Alppi / Välimeren käytävä",
+      "days": "Päivät 61–90",
+      "km": "≈6 500 km"
+    },
+    "phase4": {
+      "title": "Balkan & Itä-Eurooppa",
+      "days": "Päivät 91–120",
+      "km": "≈6 200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Kenttämuistiinpanot",
+    "title": "Kuvia tieltä",
+    "subtitle": "Dronen viivat, märkä asfaltti, piilotetut kylät.",
+    "view_all": "Avaa galleria"
+  },
+  "community": {
+    "eyebrow": "Aja kanssamme",
+    "title": "Liity saattueeseen",
+    "subtitle": "Lisää nimesi ratsastajien joukkoon, jotka kannattelevat tätä matkaa. Lähetämme kirjeitä, jotka tuoksuvat sateelta ja moottoriöljyltä.",
+    "email_placeholder": "sinun@email.fi",
+    "name_placeholder": "Nimesi (valinnainen)",
+    "city_placeholder": "Kaupunkisi (valinnainen)",
+    "message_placeholder": "Yksi rivi, jos haluat",
+    "submit": "Liity saattueeseen",
+    "submitting": "Lähetetään…",
+    "thanks": "Tervetuloa perheeseen. Tarkista postilaatikkosi pian.",
+    "error": "Jotain meni vikaan. Yritä uudelleen.",
+    "social_title": "Seuraa matkaa",
+    "social_body": "Päivittäisiä paloja Instagramissa, Facebookissa, TikTokissa, YouTubessa.",
+    "meetup_title": "Matkakalenteri",
+    "meetup_body": "Tapaamispisteet ilmestyvät tähän, kun päivämäärät on lyöty lukkoon.",
+    "meetup_coming": "Päivämäärät pian"
+  },
+  "story": {
+    "eyebrow": "Tarina",
+    "title": "Ratsastaja. Kone. Manner.",
+    "rider_title": "Ratsastaja",
+    "rider_body": "Musta nahka. Kasvot, joita ei koskaan paljasteta kokonaan. Ei brändi — läsnäolo. Ratsastaja on se osa sinua, joka haluaa lähteä eikä koskaan pyytänyt lupaa.",
+    "machine_title": "Kone",
+    "machine_body": "Kawasaki Vulcan S nahkasivulaukuilla. Hiljainen kylille, vahva vuorille.",
+    "mission_title": "Missio",
+    "mission_body": "Kuvata, kirjoittaa, ajaa — tuoda takaisin Eurooppa, joka elää moottoritien ulkopuolella. Leipurien Eurooppa viideltä, paimenten kolmen tuhannen metrin korkeudessa, sumun nielemien ajovalojen Eurooppa.",
+    "philosophy_title": "Filosofia",
+    "philosophy_body": "Vapaus ei ole pakoa.\nVapaus on oman suunnan hallintaa.\n\nJokainen kilometri ansaitaan.\nJokainen tien vaihe muuttaa ratsastajaa.\nEri maita. Eri kieliä. Sama moottorin ääni."
+  },
+  "footer": {
+    "tagline": "Sama tuuli. Sama tie. Yksi perhe.",
+    "follow": "Seuraa",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Kaikki oikeudet pidätetään.",
+    "language": "Kieli"
+  },
+  "common": {
+    "learn_more": "Lisää",
+    "back": "Takaisin",
+    "of": "/",
+    "to": "→"
+  }
+}

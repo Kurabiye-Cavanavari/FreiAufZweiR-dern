@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Főoldal",
+    "route": "Útvonal",
+    "gallery": "Galéria",
+    "community": "Közösség",
+    "story": "Történet",
+    "support": "Támogasd"
+  },
+  "hero": {
+    "badge": "120 napos Kontinentális Expedíció",
+    "title": "120 nap Európa-túra",
+    "subtitle": "Egy utazás. Több ezer kilométer. Számtalan történet.",
+    "line": "Berlinből Isztambulba. Aszfalttól a legendáig.",
+    "cta_explore": "Útvonal felfedezése",
+    "cta_join": "Csatlakozz az expedícióhoz",
+    "cta_watch": "Nézd az utazást",
+    "scroll": "Görgess"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Ez nem utazás. Ez egy kontinens, üzemanyaggal és csenddel írva.",
+    "body": "Négy szakasz. Huszonhat ország. Hetvenkét nagyváros. Több ezer falu, amelyre egyetlen térkép sem emlékszik. Egy lovas. Egy Kawasaki Vulcan S. Százhúsz nap."
+  },
+  "support": {
+    "badge": "Ez az expedíció még nem létezik",
+    "title": "Légy az utazás része",
+    "kicker": "A motor hideg. Te vagy a szikra.",
+    "lead": "Az Asphalt Odyssey egy álom, ami begyújtásra vár. Olyanok nélkül, mint te, a motor sosem indul be.",
+    "body": "Ennek a 26 országon átívelő 120 napos expedíciónak minden kilométere azoktól függ, akik hisznek benne. Nincs szponzor. Nincs tévészerződés. Csak te. A támogatásod tölti a tankot, javítja a gépet, eteti a lovast, és a megfelelő pillanatban állítja a kamerát a megfelelő helyre.",
+    "cta_donate": "Adj üzemanyagot az expedíciónak",
+    "cta_share": "Oszd meg a küldetést",
+    "why_title": "Hová megy a támogatásod",
+    "why_1": "Üzemanyag és kompok 26 országban",
+    "why_2": "Karbantartás, gumik, olaj, alkatrészek",
+    "why_3": "Kamerák, drónok, dokumentumfilmes felszerelés",
+    "why_4": "Szállás falvakban, amiket a Google sem ismer",
+    "status": "Státusz: indulás előtt — gyűjtés nyitva.",
+    "tagline": "Ugyanaz a szél. Ugyanaz az út. Egy család."
+  },
+  "numbers": {
+    "eyebrow": "A lépték",
+    "days_label": "Vezetési napok",
+    "km_label": "Kilométer",
+    "cities_label": "Nagyvárosok",
+    "countries_label": "Országok",
+    "villages_label": "Falvak",
+    "riders_label": "Lovasok a fedélzeten"
+  },
+  "road": {
+    "title": "Az út",
+    "body": "Nem az autópálya. Nem a fizetős. A hegyek közti elfeledett szalagok, egy tengerparti falu nedves aszfaltja hajnali négykor, a kavics, amely olyan kilátásnak ad helyet, amit egyetlen képeslap sem adott el."
+  },
+  "machine": {
+    "title": "A gép",
+    "body": "Egy Kawasaki Vulcan S — felesleges nélkül, bőrbe öltöztetve. Oldaltáskák. Fekete tank. Egy motor, ami nem kiált. Csak megy tovább.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Prémium bőr oldaltáskák",
+    "spec_3": "A hosszú horizontra építve"
+  },
+  "experience": {
+    "title": "Az élmény",
+    "body": "A szabadság nem szlogen. Egy tank, ami kitart még egy faluig. A testvériség egy idegen, aki kávét tölt a hegyi hágón. Az átalakulás az, amit hazaviszel, és sosem csomagoltál be.",
+    "line_1": "Magány az alpesi hágókon.",
+    "line_2": "Testvériség határtalan tüzeknél.",
+    "line_3": "A rejtett Európa, amit senki sem filmez."
+  },
+  "berlin": {
+    "title": "Berlinből Isztambulba",
+    "from": "Brandenburgi kapu",
+    "to": "Hagia Sophia",
+    "body": "Két város. Egy ív. Köztük az egész kontinens — és önmagad minden olyan változata, akivel sosem találkoztál."
+  },
+  "route_section": {
+    "eyebrow": "A négy fejezet",
+    "title": "Egy kontinens. Négy mozdulat.",
+    "subtitle": "Válassz egy fázist, és lépj be a fejezetbe.",
+    "view_full": "Teljes útvonal"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Észak-Európa / Balti-államok / Skandinávia",
+      "days": "1–30. nap",
+      "km": "≈5 800 km"
+    },
+    "phase2": {
+      "title": "Nyugat-európai hurok",
+      "days": "31–60. nap",
+      "km": "≈5 800 km"
+    },
+    "phase3": {
+      "title": "Alpesi / Mediterrán folyosó",
+      "days": "61–90. nap",
+      "km": "≈6 500 km"
+    },
+    "phase4": {
+      "title": "Balkán és Kelet-Európa",
+      "days": "91–120. nap",
+      "km": "≈6 200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Terepjegyzetek",
+    "title": "Kockák az útról",
+    "subtitle": "Drónvonalak, nedves aszfalt, rejtett falvak.",
+    "view_all": "Galéria megnyitása"
+  },
+  "community": {
+    "eyebrow": "Gyere velünk",
+    "title": "Csatlakozz a konvojhoz",
+    "subtitle": "Írd hozzá a neved a lovasokhoz, akik viszik ezt az expedíciót. Olyan leveleket küldünk, amik esőillatúak és motorolaj-szagúak.",
+    "email_placeholder": "te@email.hu",
+    "name_placeholder": "Neved (opcionális)",
+    "city_placeholder": "Városod (opcionális)",
+    "message_placeholder": "Egy sor, ha akarod",
+    "submit": "Csatlakozás a konvojhoz",
+    "submitting": "Küldés…",
+    "thanks": "Üdv a családban. Nézd a postafiókot hamarosan.",
+    "error": "Valami elromlott. Próbáld újra.",
+    "social_title": "Kövesd az utazást",
+    "social_body": "Napi töredékek Instagramon, Facebookon, TikTokon, YouTube-on.",
+    "meetup_title": "Expedíciós naptár",
+    "meetup_body": "A találkozók itt jelennek meg, amint a dátumok megvannak.",
+    "meetup_coming": "Dátumok hamarosan"
+  },
+  "story": {
+    "eyebrow": "A történet",
+    "title": "Egy lovas. Egy gép. Egy kontinens.",
+    "rider_title": "A lovas",
+    "rider_body": "Fekete bőr. Soha teljesen nem mutatott arc. Nem márka — jelenlét. A lovas az a részed, aki menni akar és sosem kért engedélyt.",
+    "machine_title": "A gép",
+    "machine_body": "Egy Kawasaki Vulcan S bőr oldaltáskákkal. Falvaknak elég csendes, hegyeknek elég erős.",
+    "mission_title": "A küldetés",
+    "mission_body": "Filmezni, írni, vezetni — visszahozni azt az Európát, ami az autópályán kívül él. Az ötkori pékekét, a 3000 méteres pásztorokét, a ködbe nyelt fényszórókét.",
+    "philosophy_title": "A Filozófia",
+    "philosophy_body": "A szabadság nem menekülés.\nA szabadság az irányod feletti uralom.\n\nMinden kilométert ki kell érdemelni.\nAz út minden szakasza megváltoztatja a lovast.\nMás országok. Más nyelvek. Ugyanaz a motorhang."
+  },
+  "footer": {
+    "tagline": "Ugyanaz a szél. Ugyanaz az út. Egy család.",
+    "follow": "Követés",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Minden jog fenntartva.",
+    "language": "Nyelv"
+  },
+  "common": {
+    "learn_more": "Több",
+    "back": "Vissza",
+    "of": "/",
+    "to": "→"
+  }
+}

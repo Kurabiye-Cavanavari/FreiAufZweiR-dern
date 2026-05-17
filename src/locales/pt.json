@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Início",
+    "route": "Rota",
+    "gallery": "Galeria",
+    "community": "Comunidade",
+    "story": "História",
+    "support": "Apoiar"
+  },
+  "hero": {
+    "badge": "Expedição Continental de 120 Dias",
+    "title": "120 Dias pela Europa",
+    "subtitle": "Uma viagem. Milhares de quilómetros. Histórias sem fim.",
+    "line": "De Berlim a Istambul. Do asfalto à lenda.",
+    "cta_explore": "Explorar a rota",
+    "cta_join": "Junta-te à expedição",
+    "cta_watch": "Ver a viagem",
+    "scroll": "Desliza"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Não é uma viagem. É um continente escrito em combustível e silêncio.",
+    "body": "Quatro fases. Vinte e seis países. Setenta e duas grandes cidades. Milhares de aldeias que nenhum mapa lembra. Um piloto. Uma Kawasaki Vulcan S. Cento e vinte dias."
+  },
+  "support": {
+    "badge": "Esta expedição ainda não existe",
+    "title": "Faz parte da viagem",
+    "kicker": "O motor está frio. Tu és a faísca.",
+    "lead": "Asphalt Odyssey é um sonho à espera de ser aceso. Sem pessoas como tu, o motor nunca arranca.",
+    "body": "Cada quilómetro desta expedição de 120 dias por mais de 25 países depende de quem acredita. Sem patrocinadores. Sem contrato de TV. Só tu. O teu apoio enche o depósito, repara a máquina, alimenta o piloto e coloca a câmara no sítio certo, no momento certo.",
+    "cta_donate": "Dar combustível à expedição",
+    "cta_share": "Partilhar a missão",
+    "why_title": "Para onde vai o teu apoio",
+    "why_1": "Combustível e ferries em 26 países",
+    "why_2": "Manutenção, pneus, óleo, peças",
+    "why_3": "Câmaras, drones, equipamento documental",
+    "why_4": "Alojamento em aldeias que o Google não vê",
+    "status": "Estado: pré-lançamento — angariação aberta.",
+    "tagline": "Mesmo vento. Mesma estrada. Uma família."
+  },
+  "numbers": {
+    "eyebrow": "A escala",
+    "days_label": "Dias de estrada",
+    "km_label": "Quilómetros",
+    "cities_label": "Grandes cidades",
+    "countries_label": "Países",
+    "villages_label": "Aldeias",
+    "riders_label": "Pilotos a bordo"
+  },
+  "road": {
+    "title": "A Estrada",
+    "body": "Não a autoestrada. Não as portagens. As fitas esquecidas entre montanhas, o asfalto molhado de uma aldeia costeira às quatro da manhã, o cascalho que cede a uma vista que nenhum postal vendeu."
+  },
+  "machine": {
+    "title": "A Máquina",
+    "body": "Uma Kawasaki Vulcan S — sem ornamentos, vestida em couro. Alforges. Depósito preto. Uma moto que não grita. Apenas continua.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Alforges em couro premium",
+    "spec_3": "Feita para o longo horizonte"
+  },
+  "experience": {
+    "title": "A Experiência",
+    "body": "Liberdade não é slogan. É um depósito que dura mais uma aldeia. Irmandade é um estranho a servir-te café num passo. Transformação é o que trazes para casa sem ter feito a mala.",
+    "line_1": "Solidão nos passos alpinos.",
+    "line_2": "Irmandade em fogos sem fronteira.",
+    "line_3": "A Europa escondida que ninguém filma."
+  },
+  "berlin": {
+    "title": "De Berlim a Istambul",
+    "from": "Portão de Brandeburgo",
+    "to": "Santa Sofia",
+    "body": "Duas cidades. Um arco. Entre elas, o continente inteiro — e cada versão de ti que nunca conheceste."
+  },
+  "route_section": {
+    "eyebrow": "Os quatro capítulos",
+    "title": "Um continente. Quatro movimentos.",
+    "subtitle": "Escolhe uma fase para entrar no capítulo.",
+    "view_full": "Ver a rota completa"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Norte da Europa / Bálticos / Escandinávia",
+      "days": "Dias 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Anel Oeste Europeu",
+      "days": "Dias 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Corredor Alpino / Mediterrâneo",
+      "days": "Dias 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balcãs & Europa de Leste",
+      "days": "Dias 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Notas de campo",
+    "title": "Imagens da estrada",
+    "subtitle": "Linhas de drone, asfalto molhado, aldeias escondidas.",
+    "view_all": "Abrir galeria"
+  },
+  "community": {
+    "eyebrow": "Cavalga connosco",
+    "title": "Junta-te ao comboio",
+    "subtitle": "Adiciona o teu nome aos pilotos que sustentam esta expedição. Enviamos cartas com cheiro a chuva e óleo de motor.",
+    "email_placeholder": "tu@email.com",
+    "name_placeholder": "O teu nome (opcional)",
+    "city_placeholder": "A tua cidade (opcional)",
+    "message_placeholder": "Uma linha, se quiseres",
+    "submit": "Entrar no comboio",
+    "submitting": "A enviar…",
+    "thanks": "Bem-vindo à família. Verifica a caixa em breve.",
+    "error": "Algo correu mal. Tenta de novo.",
+    "social_title": "Segue a viagem",
+    "social_body": "Fragmentos diários no Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Calendário da expedição",
+    "meetup_body": "Pontos de encontro aparecem aqui quando as datas estiverem fechadas.",
+    "meetup_coming": "Datas em breve"
+  },
+  "story": {
+    "eyebrow": "A história",
+    "title": "Um piloto. Uma máquina. Um continente.",
+    "rider_title": "O Piloto",
+    "rider_body": "Couro preto. Um rosto nunca totalmente revelado. Não é marca — é presença. O piloto é a parte de ti que quer partir e nunca pediu autorização.",
+    "machine_title": "A Máquina",
+    "machine_body": "Uma Kawasaki Vulcan S com alforges de couro. Silenciosa para aldeias, forte para montanhas.",
+    "mission_title": "A Missão",
+    "mission_body": "Filmar, escrever, rodar — trazer de volta a Europa que vive fora da autoestrada. A dos padeiros às cinco, dos pastores aos 3.000 metros, dos faróis engolidos pelo nevoeiro.",
+    "philosophy_title": "A Filosofia",
+    "philosophy_body": "Liberdade não é fuga.\nLiberdade é controlo sobre a tua direção.\n\nCada quilómetro é conquistado.\nCada fase da estrada muda o piloto.\nPaíses diferentes. Línguas diferentes. Mesmo som de motor."
+  },
+  "footer": {
+    "tagline": "Mesmo vento. Mesma estrada. Uma família.",
+    "follow": "Seguir",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Todos os direitos reservados.",
+    "language": "Idioma"
+  },
+  "common": {
+    "learn_more": "Saber mais",
+    "back": "Voltar",
+    "of": "de",
+    "to": "para"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Kreu",
+    "route": "Rruga",
+    "gallery": "Galeria",
+    "community": "Komuniteti",
+    "story": "Historia",
+    "support": "Mbështet"
+  },
+  "hero": {
+    "badge": "Ekspeditë Kontinentale 120-ditore",
+    "title": "120 Ditë Europa-Tur",
+    "subtitle": "Një udhëtim. Mijëra kilometra. Histori të panumërta.",
+    "line": "Nga Berlini në Stamboll. Nga asfalti në legjendë.",
+    "cta_explore": "Eksploro rrugën",
+    "cta_join": "Bashkohu ekspeditës",
+    "cta_watch": "Shiko udhëtimin",
+    "scroll": "Lëviz"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Ky nuk është udhëtim. Ky është një kontinent i shkruar me karburant dhe heshtje.",
+    "body": "Katër faza. Njëzetegjashtë vende. Shtatëdhjetëedy qytete të mëdha. Mijëra fshatra që asnjë hartë nuk i kujton. Një kalorës. Një Kawasaki Vulcan S. Njëqindenjëzet ditë."
+  },
+  "support": {
+    "badge": "Kjo ekspeditë ende nuk ekziston",
+    "title": "Bëhu pjesë e udhëtimit",
+    "kicker": "Motori është i ftohtë. Ti je shkëndija.",
+    "lead": "Asphalt Odyssey është një ëndërr që pret të ndizet. Pa njerëz si ti, motori nuk ndizet kurrë.",
+    "body": "Çdo kilometër i kësaj ekspedite 120-ditore përmes më shumë se 25 vendeve varet nga ata që besojnë. Pa sponsorë. Pa kontratë TV. Vetëm ti. Mbështetja jote mbush rezervuarin, riparon makinerinë, ushqen kalorësin dhe vendos kamerën në vendin e duhur në momentin e duhur.",
+    "cta_donate": "Jepi ekspeditës karburant",
+    "cta_share": "Ndaj misionin",
+    "why_title": "Ku shkon mbështetja jote",
+    "why_1": "Karburant dhe trageti në 26 vende",
+    "why_2": "Mirëmbajtje, goma, vaj, pjesë",
+    "why_3": "Kamera, drone, pajisje dokumentari",
+    "why_4": "Strehim në fshatra që Google nuk i njeh",
+    "status": "Statusi: para nisjes — mbledhja e hapur.",
+    "tagline": "I njëjti erë. E njëjta rrugë. Një familje."
+  },
+  "numbers": {
+    "eyebrow": "Përmasa",
+    "days_label": "Ditë vozitje",
+    "km_label": "Kilometra",
+    "cities_label": "Qytete të mëdha",
+    "countries_label": "Vende",
+    "villages_label": "Fshatra",
+    "riders_label": "Kalorës në bord"
+  },
+  "road": {
+    "title": "Rruga",
+    "body": "Jo autostrada. Jo tarifa. Shiritat e harruar midis maleve, asfalti i lagësht i një fshati bregdetar në katër mëngjes, zhavorri që i lë vendin një pamje që asnjë kartolinë s'e shiti."
+  },
+  "machine": {
+    "title": "Makineria",
+    "body": "Një Kawasaki Vulcan S — pa stoli, e veshur me lëkurë. Çanta anësore. Rezervuar i zi. Një motor që nuk bërtet. Vetëm vazhdon.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Çanta anësore lëkure premium",
+    "spec_3": "Ndërtuar për horizontin e gjatë"
+  },
+  "experience": {
+    "title": "Përvoja",
+    "body": "Liria nuk është slogan. Është një rezervuar që mjafton për një fshat tjetër. Vëllazëria është një i panjohur që të derdh kafe në një qafë mali. Transformimi është ajo që sjell në shtëpi pa e paketuar.",
+    "line_1": "Vetmi në qafat alpine.",
+    "line_2": "Vëllazëri pranë zjarreve pa kufi.",
+    "line_3": "Europa e fshehur që askush s'e filmon."
+  },
+  "berlin": {
+    "title": "Nga Berlini në Stamboll",
+    "from": "Porta e Brandenburgut",
+    "to": "Hagia Sofia",
+    "body": "Dy qytete. Një hark. Mes tyre i gjithë kontinenti — dhe çdo version i vetes që s'e ke takuar."
+  },
+  "route_section": {
+    "eyebrow": "Katër kapitujt",
+    "title": "Një kontinent. Katër lëvizje.",
+    "subtitle": "Zgjidh një fazë për të hyrë në kapitull.",
+    "view_full": "Shih të gjithë rrugën"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Europa Veriore / Balltiku / Skandinavia",
+      "days": "Ditët 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Cikli i Europës Perëndimore",
+      "days": "Ditët 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Korridori Alpin / Mesdhetar",
+      "days": "Ditët 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Ballkani dhe Europa Lindore",
+      "days": "Ditët 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Shënime nga rruga",
+    "title": "Korniza nga rruga",
+    "subtitle": "Vija droni, asfalt i lagësht, fshatra të fshehur.",
+    "view_all": "Hap galerinë"
+  },
+  "community": {
+    "eyebrow": "Eja me ne",
+    "title": "Bashkohu konvojit",
+    "subtitle": "Shto emrin tënd ndër kalorësit që mbajnë këtë ekspeditë. Dërgojmë letra që mbajnë erë shiu dhe vaji motori.",
+    "email_placeholder": "yti@email.com",
+    "name_placeholder": "Emri yt (opsional)",
+    "city_placeholder": "Qyteti yt (opsional)",
+    "message_placeholder": "Një rresht, nëse do",
+    "submit": "Bashkohu konvojit",
+    "submitting": "Po dërgohet…",
+    "thanks": "Mirësevjen në familje. Kontrollo postën së shpejti.",
+    "error": "Diçka shkoi keq. Provo sërish.",
+    "social_title": "Ndiq udhëtimin",
+    "social_body": "Fragmente ditore në Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Kalendari i ekspeditës",
+    "meetup_body": "Pikat e takimit shfaqen këtu kur datat të jenë caktuar.",
+    "meetup_coming": "Datat së shpejti"
+  },
+  "story": {
+    "eyebrow": "Historia",
+    "title": "Një kalorës. Një makinë. Një kontinent.",
+    "rider_title": "Kalorësi",
+    "rider_body": "Lëkurë e zezë. Një fytyrë që s'tregohet plotësisht. Jo markë — prezencë. Kalorësi është ajo pjesë e jotja që do të niset dhe nuk ka kërkuar leje.",
+    "machine_title": "Makineria",
+    "machine_body": "Një Kawasaki Vulcan S me çanta lëkure. E heshtur për fshatra, e fortë për male.",
+    "mission_title": "Misioni",
+    "mission_body": "Të filmosh, të shkruash, të nisesh — të sjellësh prapë Europën që jeton përtej autostradës. Të furrtarëve në pesë, të bariut në 3000 m, të dritave të gëlltitura nga mjegulla.",
+    "philosophy_title": "Filozofia",
+    "philosophy_body": "Liria nuk është arratisje.\nLiria është kontroll mbi drejtimin tënd.\n\nÇdo kilometër fitohet.\nÇdo fazë e rrugës ndryshon kalorësin.\nVende të ndryshme. Gjuhë të ndryshme. I njëjti tingull motori."
+  },
+  "footer": {
+    "tagline": "I njëjti erë. E njëjta rrugë. Një familje.",
+    "follow": "Ndiq",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Të gjitha të drejtat të rezervuara.",
+    "language": "Gjuha"
+  },
+  "common": {
+    "learn_more": "Më shumë",
+    "back": "Mbrapa",
+    "of": "/",
+    "to": "→"
+  }
+}

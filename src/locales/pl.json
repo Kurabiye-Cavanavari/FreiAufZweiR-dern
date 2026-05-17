@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Start",
+    "route": "Trasa",
+    "gallery": "Galeria",
+    "community": "Społeczność",
+    "story": "Historia",
+    "support": "Wesprzyj"
+  },
+  "hero": {
+    "badge": "120-dniowa Wyprawa Kontynentalna",
+    "title": "120 Dni Tour Europy",
+    "subtitle": "Jedna podróż. Tysiące kilometrów. Niezliczone historie.",
+    "line": "Z Berlina do Stambułu. Z asfaltu do legendy.",
+    "cta_explore": "Poznaj trasę",
+    "cta_join": "Dołącz do wyprawy",
+    "cta_watch": "Zobacz podróż",
+    "scroll": "Przewiń"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "To nie wyprawa. To kontynent zapisany paliwem i ciszą.",
+    "body": "Cztery etapy. Dwadzieścia sześć krajów. Siedemdziesiąt dwie wielkie miasta. Tysiące wsi, których żadna mapa nie pamięta. Jeden jeździec. Jedna Kawasaki Vulcan S. Sto dwadzieścia dni."
+  },
+  "support": {
+    "badge": "Ta wyprawa jeszcze nie istnieje",
+    "title": "Stań się częścią podróży",
+    "kicker": "Silnik jest zimny. Ty jesteś iskrą.",
+    "lead": "Asphalt Odyssey to sen, który czeka, by go zapalić. Bez ludzi takich jak ty silnik nigdy nie ruszy.",
+    "body": "Każdy kilometr tej 120-dniowej wyprawy przez ponad 25 krajów zależy od tych, którzy wierzą. Bez sponsorów. Bez umów telewizyjnych. Tylko ty. Twoje wsparcie napełnia bak, naprawia maszynę, karmi jeźdźca i ustawia kamerę we właściwym miejscu we właściwym momencie.",
+    "cta_donate": "Daj paliwo wyprawie",
+    "cta_share": "Podziel się misją",
+    "why_title": "Na co idzie twoje wsparcie",
+    "why_1": "Paliwo i promy w 26 krajach",
+    "why_2": "Serwis, opony, olej, części",
+    "why_3": "Kamery, drony, sprzęt dokumentalny",
+    "why_4": "Noclegi we wsiach, których nie zna Google",
+    "status": "Status: przed startem — zbiórka otwarta.",
+    "tagline": "Ten sam wiatr. Ta sama droga. Jedna rodzina."
+  },
+  "numbers": {
+    "eyebrow": "Skala",
+    "days_label": "Dni jazdy",
+    "km_label": "Kilometry",
+    "cities_label": "Duże miasta",
+    "countries_label": "Kraje",
+    "villages_label": "Wsie",
+    "riders_label": "Jeźdźcy na pokładzie"
+  },
+  "road": {
+    "title": "Droga",
+    "body": "Nie autostrada. Nie płatne. Zapomniane wstęgi między górami, mokry asfalt nadmorskiej wsi o czwartej rano, żwir, który ustępuje widokowi, którego żadna pocztówka nie sprzedała."
+  },
+  "machine": {
+    "title": "Maszyna",
+    "body": "Kawasaki Vulcan S — pozbawiona ozdób, ubrana w skórę. Sakwy boczne. Czarny bak. Motocykl, który nie krzyczy. On po prostu jedzie dalej.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium skórzane sakwy",
+    "spec_3": "Stworzona na długi horyzont"
+  },
+  "experience": {
+    "title": "Doświadczenie",
+    "body": "Wolność to nie hasło. To bak, który starczy jeszcze na jedną wieś. Braterstwo to obcy, który leje ci kawę na górskim przełęczy. Przemiana to to, co przywozisz do domu, czego nigdy nie zapakowałeś.",
+    "line_1": "Samotność na alpejskich przełęczach.",
+    "line_2": "Braterstwo przy ogniach bez granic.",
+    "line_3": "Ukryta Europa, której nikt nie kręci."
+  },
+  "berlin": {
+    "title": "Z Berlina do Stambułu",
+    "from": "Brama Brandenburska",
+    "to": "Hagia Sophia",
+    "body": "Dwa miasta. Jeden łuk. Między nimi cały kontynent — i każda wersja ciebie, której nigdy nie spotkałeś."
+  },
+  "route_section": {
+    "eyebrow": "Cztery rozdziały",
+    "title": "Jeden kontynent. Cztery ruchy.",
+    "subtitle": "Wybierz etap, by wejść do rozdziału.",
+    "view_full": "Zobacz całą trasę"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Europa Północna / Bałtyk / Skandynawia",
+      "days": "Dni 1–30",
+      "km": "≈5 800 km"
+    },
+    "phase2": {
+      "title": "Pętla Europy Zachodniej",
+      "days": "Dni 31–60",
+      "km": "≈5 800 km"
+    },
+    "phase3": {
+      "title": "Korytarz alpejski / śródziemnomorski",
+      "days": "Dni 61–90",
+      "km": "≈6 500 km"
+    },
+    "phase4": {
+      "title": "Bałkany i Europa Wschodnia",
+      "days": "Dni 91–120",
+      "km": "≈6 200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Notatki z trasy",
+    "title": "Kadry z drogi",
+    "subtitle": "Linie z drona, mokry asfalt, ukryte wsie.",
+    "view_all": "Otwórz galerię"
+  },
+  "community": {
+    "eyebrow": "Jedź z nami",
+    "title": "Dołącz do kolumny",
+    "subtitle": "Dopisz swoje imię do jeźdźców, którzy niosą tę wyprawę. Wysyłamy listy pachnące deszczem i olejem silnikowym.",
+    "email_placeholder": "twoj@email.pl",
+    "name_placeholder": "Twoje imię (opcjonalnie)",
+    "city_placeholder": "Twoje miasto (opcjonalnie)",
+    "message_placeholder": "Linijka, jeśli chcesz",
+    "submit": "Dołącz do kolumny",
+    "submitting": "Wysyłanie…",
+    "thanks": "Witamy w rodzinie. Sprawdź skrzynkę wkrótce.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie.",
+    "social_title": "Śledź podróż",
+    "social_body": "Codzienne fragmenty na Instagramie, Facebooku, TikToku, YouTube.",
+    "meetup_title": "Kalendarz wyprawy",
+    "meetup_body": "Punkty spotkań pojawią się, gdy daty będą znane.",
+    "meetup_coming": "Daty wkrótce"
+  },
+  "story": {
+    "eyebrow": "Historia",
+    "title": "Jeździec. Maszyna. Kontynent.",
+    "rider_title": "Jeździec",
+    "rider_body": "Czarna skóra. Twarz nigdy w pełni odsłonięta. To nie marka — to obecność. Jeździec to ta część ciebie, która chce wyruszyć i nigdy nie prosiła o zgodę.",
+    "machine_title": "Maszyna",
+    "machine_body": "Kawasaki Vulcan S w skórzanych sakwach. Cicha dla wsi, mocna dla gór.",
+    "mission_title": "Misja",
+    "mission_body": "Filmować, pisać, jechać — przywieźć Europę, która żyje obok autostrady. Piekarzy o piątej, pasterzy na 3000 m, reflektory pochłonięte mgłą.",
+    "philosophy_title": "Filozofia",
+    "philosophy_body": "Wolność to nie ucieczka.\nWolność to kontrola nad własnym kierunkiem.\n\nKażdy kilometr trzeba zasłużyć.\nKażdy etap drogi zmienia jeźdźca.\nInne kraje. Inne języki. Ten sam dźwięk silnika."
+  },
+  "footer": {
+    "tagline": "Ten sam wiatr. Ta sama droga. Jedna rodzina.",
+    "follow": "Obserwuj",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "language": "Język"
+  },
+  "common": {
+    "learn_more": "Więcej",
+    "back": "Wstecz",
+    "of": "/",
+    "to": "→"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Početna",
+    "route": "Ruta",
+    "gallery": "Galerija",
+    "community": "Zajednica",
+    "story": "Priča",
+    "support": "Podrži"
+  },
+  "hero": {
+    "badge": "120-dnevna kontinentalna ekspedicija",
+    "title": "120 dana Evropa-tura",
+    "subtitle": "Jedno putovanje. Hiljade kilometara. Bezbroj priča.",
+    "line": "Iz Berlina u Istanbul. Od asfalta do legende.",
+    "cta_explore": "Istraži rutu",
+    "cta_join": "Pridruži se ekspediciji",
+    "cta_watch": "Gledaj putovanje",
+    "scroll": "Skroluj"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Ovo nije putovanje. Ovo je kontinent napisan gorivom i tišinom.",
+    "body": "Četiri faze. Dvadeset šest zemalja. Sedamdeset dva velika grada. Hiljade sela kojih se nijedna mapa ne sjeća. Jedan vozač. Jedna Kawasaki Vulcan S. Sto dvadeset dana."
+  },
+  "support": {
+    "badge": "Ova ekspedicija još ne postoji",
+    "title": "Postani dio putovanja",
+    "kicker": "Motor je hladan. Ti si iskra.",
+    "lead": "Asphalt Odyssey je san koji čeka da se zapali. Bez ljudi kao što si ti motor nikada neće krenuti.",
+    "body": "Svaki kilometar ove 120-dnevne ekspedicije kroz više od 25 zemalja zavisi od onih koji vjeruju. Bez sponzora. Bez TV ugovora. Samo ti. Tvoja podrška puni rezervoar, popravlja mašinu, hrani vozača i postavlja kameru na pravo mjesto u pravom trenutku.",
+    "cta_donate": "Daj ekspediciji gorivo",
+    "cta_share": "Podijeli misiju",
+    "why_title": "Gdje ide tvoja podrška",
+    "why_1": "Gorivo i trajekti u 26 zemalja",
+    "why_2": "Održavanje, gume, ulje, dijelovi",
+    "why_3": "Kamere, dronovi, dokumentarna oprema",
+    "why_4": "Smještaj u selima koje Google ne zna",
+    "status": "Status: prije lansiranja — prikupljanje otvoreno.",
+    "tagline": "Isti vjetar. Isti put. Jedna porodica."
+  },
+  "numbers": {
+    "eyebrow": "Razmjer",
+    "days_label": "Dani vožnje",
+    "km_label": "Kilometri",
+    "cities_label": "Veliki gradovi",
+    "countries_label": "Zemlje",
+    "villages_label": "Sela",
+    "riders_label": "Vozača s nama"
+  },
+  "road": {
+    "title": "Put",
+    "body": "Ne autoput. Ne putarine. Zaboravljene trake među planinama, mokri asfalt primorskog sela u četiri ujutro, šljunak koji ustupa mjesto pogledu koji nijedna razglednica nije prodala."
+  },
+  "machine": {
+    "title": "Mašina",
+    "body": "Kawasaki Vulcan S — bez ukrasa, obučena u kožu. Bočne torbe. Crni rezervoar. Motocikl koji ne viče. Samo ide dalje.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium kožne bočne torbe",
+    "spec_3": "Napravljena za dugi horizont"
+  },
+  "experience": {
+    "title": "Iskustvo",
+    "body": "Sloboda nije slogan. To je rezervoar koji traje još jedno selo. Bratstvo je stranac koji ti sipa kafu na prevoju. Preobrazba je ono što doneseš kući, a nisi spakovao.",
+    "line_1": "Samoća na alpskim prevojima.",
+    "line_2": "Bratstvo uz vatre bez granica.",
+    "line_3": "Skrivena Evropa koju niko ne snima."
+  },
+  "berlin": {
+    "title": "Iz Berlina u Istanbul",
+    "from": "Brandenburška kapija",
+    "to": "Aja Sofija",
+    "body": "Dva grada. Jedan luk. Između njih cijeli kontinent — i svaka verzija tebe koju nisi sreo."
+  },
+  "route_section": {
+    "eyebrow": "Četiri poglavlja",
+    "title": "Jedan kontinent. Četiri pokreta.",
+    "subtitle": "Izaberi fazu da uđeš u poglavlje.",
+    "view_full": "Vidi cijelu rutu"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Sjeverna Evropa / Baltik / Skandinavija",
+      "days": "Dani 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Zapadnoevropska petlja",
+      "days": "Dani 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Alpski / Mediteranski koridor",
+      "days": "Dani 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balkan i Istočna Evropa",
+      "days": "Dani 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Bilješke s puta",
+    "title": "Kadrovi s puta",
+    "subtitle": "Dronove linije, mokar asfalt, skrivena sela.",
+    "view_all": "Otvori galeriju"
+  },
+  "community": {
+    "eyebrow": "Vozi s nama",
+    "title": "Pridruži se koloni",
+    "subtitle": "Dopiši svoje ime vozačima koji nose ovu ekspediciju. Šaljemo pisma koja mirišu na kišu i motorno ulje.",
+    "email_placeholder": "tvoj@email.ba",
+    "name_placeholder": "Tvoje ime (opciono)",
+    "city_placeholder": "Tvoj grad (opciono)",
+    "message_placeholder": "Red, ako želiš",
+    "submit": "Pridruži se koloni",
+    "submitting": "Šaljem…",
+    "thanks": "Dobrodošao u porodicu. Provjeri sanduče uskoro.",
+    "error": "Nešto je pošlo po zlu. Pokušaj ponovo.",
+    "social_title": "Prati putovanje",
+    "social_body": "Dnevni fragmenti na Instagramu, Facebooku, TikToku, YouTubeu.",
+    "meetup_title": "Kalendar ekspedicije",
+    "meetup_body": "Mjesta okupljanja pojavit će se kad datumi budu poznati.",
+    "meetup_coming": "Datumi uskoro"
+  },
+  "story": {
+    "eyebrow": "Priča",
+    "title": "Vozač. Mašina. Kontinent.",
+    "rider_title": "Vozač",
+    "rider_body": "Crna koža. Lice nikada potpuno otkriveno. Nije brend — prisutnost. Vozač je onaj dio tebe koji želi otići i nikad nije tražio dozvolu.",
+    "machine_title": "Mašina",
+    "machine_body": "Kawasaki Vulcan S s kožnim bočnim torbama. Tiha za sela, snažna za planine.",
+    "mission_title": "Misija",
+    "mission_body": "Snimati, pisati, voziti — vratiti Evropu koja živi mimo autoputa. Pekara u pet, pastira na 3000 m, farova koje guta magla.",
+    "philosophy_title": "Filozofija",
+    "philosophy_body": "Sloboda nije bijeg.\nSloboda je kontrola nad vlastitim smjerom.\n\nSvaki kilometar se zaradi.\nSvaka faza puta mijenja vozača.\nDruge zemlje. Drugi jezici. Isti zvuk motora."
+  },
+  "footer": {
+    "tagline": "Isti vjetar. Isti put. Jedna porodica.",
+    "follow": "Prati",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Sva prava zadržana.",
+    "language": "Jezik"
+  },
+  "common": {
+    "learn_more": "Više",
+    "back": "Natrag",
+    "of": "/",
+    "to": "→"
+  }
+}

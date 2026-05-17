@@ -1,0 +1,123 @@
+{
+  "nav": { "home": "Start", "route": "Route", "gallery": "Galerie", "community": "Community", "story": "Story", "support": "Unterstützen" },
+  "hero": {
+    "badge": "120-Tage-Kontinental-Expedition",
+    "title": "120 Tage Europa-Tour",
+    "subtitle": "Eine Reise. Tausende Kilometer. Unzählige Geschichten.",
+    "line": "Von Berlin nach Istanbul. Vom Asphalt zur Legende.",
+    "cta_explore": "Route entdecken",
+    "cta_join": "Werde Teil der Expedition",
+    "cta_watch": "Die Reise ansehen",
+    "scroll": "Scrollen"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Das ist keine Reise. Das ist ein Kontinent — geschrieben in Treibstoff und Stille.",
+    "body": "Vier Phasen. Sechsundzwanzig Länder. Zweiundsiebzig Großstädte. Tausende Dörfer, an die keine Karte sich erinnert. Ein Fahrer. Eine Kawasaki Vulcan S. Einhundertzwanzig Tage."
+  },
+  "support": {
+    "badge": "Diese Expedition existiert noch nicht",
+    "title": "Werde Teil der Reise",
+    "kicker": "Der Motor ist kalt. Du bist der Funke.",
+    "lead": "Asphalt Odyssey ist ein Traum, der entzündet werden will. Ohne Menschen wie dich springt der Motor nie an.",
+    "body": "Jeder Kilometer dieser 120-tägigen Expedition durch mehr als 25 Länder hängt von den Menschen ab, die daran glauben. Es gibt keine Sponsoren. Keinen TV-Vertrag. Nur dich. Deine Unterstützung füllt den Tank, repariert die Maschine, ernährt den Fahrer und stellt die Kamera im richtigen Moment an den richtigen Ort.",
+    "cta_donate": "Expedition unterstützen",
+    "cta_share": "Die Mission teilen",
+    "why_title": "Wofür deine Unterstützung verwendet wird",
+    "why_1": "Treibstoff & Fähren durch 26 Länder",
+    "why_2": "Wartung, Reifen, Öl, Ersatzteile",
+    "why_3": "Kameras, Drohnen, Doku-Ausrüstung",
+    "why_4": "Unterkunft in Dörfern ohne Namen auf Google",
+    "status": "Status: Vorlaunch — Fundraising läuft.",
+    "tagline": "Gleicher Wind. Gleiche Straße. Eine Familie."
+  },
+  "numbers": {
+    "eyebrow": "Das Ausmaß",
+    "days_label": "Fahrtage",
+    "km_label": "Kilometer",
+    "cities_label": "Großstädte",
+    "countries_label": "Länder",
+    "villages_label": "Dörfer",
+    "riders_label": "Fahrer dabei"
+  },
+  "road": {
+    "title": "Die Straße",
+    "body": "Nicht die Autobahn. Nicht die Maut. Die vergessenen Bänder zwischen den Bergen, der nasse Asphalt eines Küstendorfes um vier Uhr morgens, der Schotter, der einer Aussicht weicht, die keine Postkarte je verkauft hat."
+  },
+  "machine": {
+    "title": "Die Maschine",
+    "body": "Eine Kawasaki Vulcan S — befreit vom Schein, gekleidet in Leder. Seitentaschen. Schwarzer Tank. Eine Maschine, die nicht schreit. Sie fährt einfach weiter.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium-Ledertaschen",
+    "spec_3": "Gebaut für den langen Horizont"
+  },
+  "experience": {
+    "title": "Das Erlebnis",
+    "body": "Freiheit ist kein Slogan. Sie ist ein Tank, der für ein Dorf mehr reicht. Brüderlichkeit ist ein Fremder, der dir am Bergpass Kaffee einschenkt. Verwandlung ist das, was du heimbringst und nie eingepackt hast.",
+    "line_1": "Einsamkeit auf alpinen Pässen.",
+    "line_2": "Brüderlichkeit an grenzenlosen Feuern.",
+    "line_3": "Das versteckte Europa, das niemand filmt."
+  },
+  "berlin": {
+    "title": "Berlin nach Istanbul",
+    "from": "Brandenburger Tor",
+    "to": "Hagia Sophia",
+    "body": "Zwei Städte. Ein Bogen. Dazwischen der ganze Kontinent — und jede Version deiner selbst, der du nie begegnet bist."
+  },
+  "route_section": {
+    "eyebrow": "Die vier Kapitel",
+    "title": "Ein Kontinent. Vier Bewegungen.",
+    "subtitle": "Wähle eine Phase, um das Kapitel zu betreten.",
+    "view_full": "Komplette Route ansehen"
+  },
+  "phases": {
+    "phase1": { "title": "Nordeuropa / Baltikum / Skandinavien", "days": "Tag 1–30", "km": "≈5.800 km" },
+    "phase2": { "title": "Westeuropa-Schleife", "days": "Tag 31–60", "km": "≈5.800 km" },
+    "phase3": { "title": "Alpen- / Mittelmeerkorridor", "days": "Tag 61–90", "km": "≈6.500 km" },
+    "phase4": { "title": "Balkan & Osteuropa-Tiefenfahrt", "days": "Tag 91–120", "km": "≈6.200 km" }
+  },
+  "gallery_section": {
+    "eyebrow": "Notizen vom Feld",
+    "title": "Bilder von der Straße",
+    "subtitle": "Drohnenlinien, nasser Asphalt, versteckte Dörfer.",
+    "view_all": "Galerie öffnen"
+  },
+  "community": {
+    "eyebrow": "Fahre mit uns",
+    "title": "Schließe dich dem Konvoi an",
+    "subtitle": "Trag deinen Namen ein bei den Fahrern, die diese Expedition tragen. Wir schreiben Briefe, die nach Regen und Motoröl riechen.",
+    "email_placeholder": "deine@email.de",
+    "name_placeholder": "Dein Name (optional)",
+    "city_placeholder": "Deine Stadt (optional)",
+    "message_placeholder": "Eine Zeile, wenn du magst",
+    "submit": "Dem Konvoi beitreten",
+    "submitting": "Wird gesendet…",
+    "thanks": "Willkommen in der Familie. Schau bald in dein Postfach.",
+    "error": "Etwas ist schiefgelaufen. Versuche es erneut.",
+    "social_title": "Folge der Reise",
+    "social_body": "Tägliche Fragmente von der Straße auf Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Expeditions-Kalender",
+    "meetup_body": "Treffpunkte entlang der Route erscheinen hier, sobald die Daten feststehen.",
+    "meetup_coming": "Termine bald"
+  },
+  "story": {
+    "eyebrow": "Die Geschichte",
+    "title": "Ein Fahrer. Eine Maschine. Ein Kontinent.",
+    "rider_title": "Der Fahrer",
+    "rider_body": "Schwarzes Leder. Schwere Stiefel. Ein Helm, der mehr verbirgt als ein Gesicht.\nKein Influencer. Kein Tourist.\nEin Fahrer, geformt von langen Straßen, schlaflosen Nächten, Disziplin und dem Drang, weiterzufahren.\n\nZum Teil Cyber-Mind. Zum Teil Nomadenseele.\nJemand, der Systeme, Stille und Stürme gleichermaßen versteht.\nDer Fahrer steht für jeden, der je auf eine Karte schaute und dachte: Es muss mehr geben als Routine.",
+    "machine_title": "Die Maschine",
+    "machine_body": "Eine Kawasaki Vulcan S, ausgestattet mit Ledertaschen, Straßenstaub und Geschichten von jeder überquerten Grenze.\nMinimal. Zuverlässig. Kompromisslos roh.\nGebaut für Bergkurven, industrielle Nebenstraßen, Küstenstraßen und Mitternachtstankstellen weit weg von Zuhause.\n\nNicht die lauteste Maschine auf der Straße. Nur eine, die nie aufhört, da zu sein.",
+    "mission_title": "Die Mission",
+    "mission_body": "120 Tage durch Europa zu fahren.\nVergessene Orte, verborgene Kulturen, echte Menschen und die Atmosphäre zu dokumentieren, die jenseits von Algorithmen und Reisebroschüren existiert.\n\nDas Europa der Frühbäcker, der Fischer in kalten Häfen, der verlassenen Militärstraßen, des alpinen Nebels, der neonbeleuchteten Tankstellen und der Gespräche, die ohne gemeinsame Sprache geführt werden.\n\nDiese Reise vereint Storytelling, Kinematografie, Ingenieursdenken und die Philosophie der Freiheit auf zwei Rädern.",
+    "philosophy_title": "Die Philosophie",
+    "philosophy_body": "Freiheit ist keine Flucht.\nFreiheit ist Kontrolle über die eigene Richtung.\n\nJeder Kilometer wird verdient.\nJede Phase der Straße verändert den Fahrer.\nAndere Länder. Andere Sprachen. Derselbe Motorklang."
+  },
+  "footer": {
+    "tagline": "Gleicher Wind. Gleiche Straße. Eine Familie.",
+    "follow": "Folgen",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Alle Rechte vorbehalten.",
+    "language": "Sprache"
+  },
+  "common": { "learn_more": "Mehr erfahren", "back": "Zurück", "of": "von", "to": "nach" }
+}

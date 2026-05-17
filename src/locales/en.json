@@ -1,0 +1,123 @@
+{
+  "nav": { "home": "Home", "route": "Route", "gallery": "Gallery", "community": "Community", "story": "Story", "support": "Support" },
+  "hero": {
+    "badge": "120-Day Continental Expedition",
+    "title": "120 Tage Europa-Tour",
+    "subtitle": "One journey. Thousands of kilometers. Countless stories.",
+    "line": "From Berlin to Istanbul. From asphalt to legend.",
+    "cta_explore": "Explore the Route",
+    "cta_join": "Join the Expedition",
+    "cta_watch": "Watch the Journey",
+    "scroll": "Scroll"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "This is not a trip. It is a continent, written in fuel and silence.",
+    "body": "Four phases. Twenty-six countries. Seventy-two major cities. Thousands of villages no map remembers. One rider. One Kawasaki Vulcan S. One hundred and twenty days."
+  },
+  "support": {
+    "badge": "This Expedition Doesn't Exist Yet",
+    "title": "Become Part of the Journey",
+    "kicker": "The engine is cold. You are the spark.",
+    "lead": "Asphalt Odyssey is a dream waiting to be ignited. Without people like you, the engine never starts.",
+    "body": "Every kilometer of this 120-day expedition across more than 25 countries depends on the people who believe in it. There are no sponsors. No TV deal. Only you. Your support fills the tank, repairs the machine, feeds the rider, and puts the camera in the right place at the right moment.",
+    "cta_donate": "Fuel the Expedition",
+    "cta_share": "Share the Mission",
+    "why_title": "Where your support goes",
+    "why_1": "Fuel & ferries across 26 countries",
+    "why_2": "Maintenance, tires, oil, parts",
+    "why_3": "Cameras, drones, documentary gear",
+    "why_4": "Lodging in villages that have no name on Google",
+    "status": "Status: Pre-launch — fundraising open.",
+    "tagline": "Same wind. Same road. One family."
+  },
+  "numbers": {
+    "eyebrow": "The Scale",
+    "days_label": "Riding Days",
+    "km_label": "Kilometers",
+    "cities_label": "Major Cities",
+    "countries_label": "Countries",
+    "villages_label": "Villages",
+    "riders_label": "Riders Onboard"
+  },
+  "road": {
+    "title": "The Road",
+    "body": "Not the autobahn. Not the toll roads. The forgotten ribbons between mountains, the wet asphalt of a coastal village at 4 a.m., the gravel that gives way to a view no postcard ever sold."
+  },
+  "machine": {
+    "title": "The Machine",
+    "body": "A Kawasaki Vulcan S — stripped of pretence, dressed in leather. Side bags. Black tank. The kind of motorcycle that doesn't shout. It just keeps going.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium leather side bags",
+    "spec_3": "Built for the long horizon"
+  },
+  "experience": {
+    "title": "The Experience",
+    "body": "Freedom is not a slogan. It is a tank that lasts one more village. Brotherhood is a stranger pouring you coffee at a mountain pass. Transformation is what you bring home that you never packed.",
+    "line_1": "Solitude on alpine passes.",
+    "line_2": "Brotherhood at borderless fires.",
+    "line_3": "The hidden Europe nobody films."
+  },
+  "berlin": {
+    "title": "Berlin to Istanbul",
+    "from": "Brandenburg Gate",
+    "to": "Hagia Sophia",
+    "body": "Two cities. One arc. Between them, the entire continent — and every version of yourself you've never met."
+  },
+  "route_section": {
+    "eyebrow": "The Four Chapters",
+    "title": "One Continent. Four Movements.",
+    "subtitle": "Tap a phase to enter the chapter.",
+    "view_full": "View the full route"
+  },
+  "phases": {
+    "phase1": { "title": "Northern Europe / Baltics / Scandinavia", "days": "Days 1–30", "km": "≈5,800 km" },
+    "phase2": { "title": "Western Europe Loop", "days": "Days 31–60", "km": "≈5,800 km" },
+    "phase3": { "title": "Alpine / Mediterranean Corridor", "days": "Days 61–90", "km": "≈6,500 km" },
+    "phase4": { "title": "Balkans & Eastern Europe Deep Dive", "days": "Days 91–120", "km": "≈6,200 km" }
+  },
+  "gallery_section": {
+    "eyebrow": "Field Notes",
+    "title": "Frames from the Road",
+    "subtitle": "Drone lines, wet asphalt, hidden villages.",
+    "view_all": "Open the gallery"
+  },
+  "community": {
+    "eyebrow": "Ride With Us",
+    "title": "Join the Convoy",
+    "subtitle": "Add your name to the riders who carry this expedition forward. We send the kind of letters that smell of rain and engine oil.",
+    "email_placeholder": "your@email.com",
+    "name_placeholder": "Your name (optional)",
+    "city_placeholder": "Your city (optional)",
+    "message_placeholder": "A line, if you wish",
+    "submit": "Join the convoy",
+    "submitting": "Sending…",
+    "thanks": "Welcome to the family. Check your inbox soon.",
+    "error": "Something went wrong. Try again.",
+    "social_title": "Follow the journey",
+    "social_body": "Daily fragments from the road on Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Expedition Calendar",
+    "meetup_body": "Meetup points along the route will appear here once dates are set.",
+    "meetup_coming": "Dates coming soon"
+  },
+  "story": {
+    "eyebrow": "The Story",
+    "title": "A rider. A machine. A continent.",
+    "rider_title": "The Rider",
+    "rider_body": "Black leather. Heavy boots. A helmet hiding more than a face.\nNot an influencer. Not a tourist.\nA rider shaped by long roads, sleepless nights, discipline, and the need to keep moving.\n\nPart cyber mind. Part nomad soul.\nSomeone who understands systems, silence, and storms alike.\nThe rider represents everyone who ever looked at a map and thought: there has to be more than routine.",
+    "machine_title": "The Machine",
+    "machine_body": "A Kawasaki Vulcan S equipped with leather side bags, road dust, and stories from every border crossed.\nMinimal. Reliable. Unapologetically raw.\nBuilt for mountain curves, industrial backroads, coastal highways, and midnight fuel stops somewhere far from home.\n\nNot the loudest machine on the road. Just one that never stops showing up.",
+    "mission_title": "The Mission",
+    "mission_body": "To ride across Europe for 120 days.\nTo document forgotten places, hidden cultures, real people, and the atmosphere that exists beyond algorithms and tourist brochures.\n\nTo capture the Europe of early-morning bakers, fishermen at cold harbors, abandoned military roads, alpine fog, neon-lit fuel stations, and conversations that happen without speaking the same language.\n\nThis journey combines storytelling, cinematography, engineering mentality, and the philosophy of freedom on two wheels.",
+    "philosophy_title": "The Philosophy",
+    "philosophy_body": "Freedom is not escape.\nFreedom is control over your own direction.\n\nEvery kilometer is earned.\nEvery phase of the road changes the rider.\nDifferent countries. Different languages. Same engine sound."
+  },
+  "footer": {
+    "tagline": "Same wind. Same road. One family.",
+    "follow": "Follow",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "All rights reserved.",
+    "language": "Language"
+  },
+  "common": { "learn_more": "Learn more", "back": "Back", "of": "of", "to": "to" }
+}

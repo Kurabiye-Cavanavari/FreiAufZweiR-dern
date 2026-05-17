@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "route": "Itinéraire",
+    "gallery": "Galerie",
+    "community": "Communauté",
+    "story": "Histoire",
+    "support": "Soutenir"
+  },
+  "hero": {
+    "badge": "Expédition Continentale de 120 Jours",
+    "title": "120 Jours, Tour d'Europe",
+    "subtitle": "Un voyage. Des milliers de kilomètres. D'innombrables histoires.",
+    "line": "De Berlin à Istanbul. De l'asphalte à la légende.",
+    "cta_explore": "Découvrir l'itinéraire",
+    "cta_join": "Rejoindre l'expédition",
+    "cta_watch": "Voir le voyage",
+    "scroll": "Faites défiler"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Ce n'est pas un voyage. C'est un continent écrit en carburant et en silence.",
+    "body": "Quatre phases. Vingt-six pays. Soixante-douze grandes villes. Des milliers de villages dont aucune carte ne se souvient. Un pilote. Une Kawasaki Vulcan S. Cent vingt jours."
+  },
+  "support": {
+    "badge": "Cette expédition n'existe pas encore",
+    "title": "Faites partie du voyage",
+    "kicker": "Le moteur est froid. Vous êtes l'étincelle.",
+    "lead": "Asphalt Odyssey est un rêve qui attend d'être allumé. Sans des gens comme vous, le moteur ne démarre jamais.",
+    "body": "Chaque kilomètre de cette expédition de 120 jours à travers plus de 25 pays dépend de ceux qui y croient. Pas de sponsors. Pas de contrat TV. Seulement vous. Votre soutien remplit le réservoir, répare la machine, nourrit le pilote et place la caméra au bon moment, au bon endroit.",
+    "cta_donate": "Alimenter l'expédition",
+    "cta_share": "Partager la mission",
+    "why_title": "À quoi sert votre soutien",
+    "why_1": "Carburant et ferries à travers 26 pays",
+    "why_2": "Entretien, pneus, huile, pièces",
+    "why_3": "Caméras, drones, équipement documentaire",
+    "why_4": "Hébergement dans des villages absents de Google",
+    "status": "Statut : pré-lancement — collecte ouverte.",
+    "tagline": "Même vent. Même route. Une famille."
+  },
+  "numbers": {
+    "eyebrow": "L'échelle",
+    "days_label": "Jours de route",
+    "km_label": "Kilomètres",
+    "cities_label": "Grandes villes",
+    "countries_label": "Pays",
+    "villages_label": "Villages",
+    "riders_label": "Pilotes à bord"
+  },
+  "road": {
+    "title": "La Route",
+    "body": "Pas l'autoroute. Pas les péages. Les rubans oubliés entre les montagnes, l'asphalte mouillé d'un village côtier à quatre heures du matin, le gravier qui cède à une vue qu'aucune carte postale n'a vendue."
+  },
+  "machine": {
+    "title": "La Machine",
+    "body": "Une Kawasaki Vulcan S — dépouillée du superflu, habillée de cuir. Sacs latéraux. Réservoir noir. Une moto qui ne crie pas. Elle continue, simplement.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Sacs latéraux en cuir premium",
+    "spec_3": "Conçue pour le long horizon"
+  },
+  "experience": {
+    "title": "L'Expérience",
+    "body": "La liberté n'est pas un slogan. C'est un réservoir qui dure un village de plus. La fraternité, c'est un inconnu qui vous sert un café sur un col. La transformation, c'est ce que vous ramenez sans l'avoir emporté.",
+    "line_1": "Solitude sur les cols alpins.",
+    "line_2": "Fraternité aux feux sans frontières.",
+    "line_3": "L'Europe cachée que personne ne filme."
+  },
+  "berlin": {
+    "title": "De Berlin à Istanbul",
+    "from": "Porte de Brandebourg",
+    "to": "Sainte-Sophie",
+    "body": "Deux villes. Un seul arc. Entre les deux, tout le continent — et toutes les versions de vous-même que vous n'avez jamais rencontrées."
+  },
+  "route_section": {
+    "eyebrow": "Les Quatre Chapitres",
+    "title": "Un continent. Quatre mouvements.",
+    "subtitle": "Choisissez une phase pour entrer dans le chapitre.",
+    "view_full": "Voir l'itinéraire complet"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Europe du Nord / Baltique / Scandinavie",
+      "days": "Jours 1–30",
+      "km": "≈5 800 km"
+    },
+    "phase2": {
+      "title": "Boucle Europe de l'Ouest",
+      "days": "Jours 31–60",
+      "km": "≈5 800 km"
+    },
+    "phase3": {
+      "title": "Corridor Alpin / Méditerranéen",
+      "days": "Jours 61–90",
+      "km": "≈6 500 km"
+    },
+    "phase4": {
+      "title": "Balkans & Europe de l'Est",
+      "days": "Jours 91–120",
+      "km": "≈6 200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Carnets de route",
+    "title": "Images de la route",
+    "subtitle": "Lignes de drone, asphalte mouillé, villages cachés.",
+    "view_all": "Ouvrir la galerie"
+  },
+  "community": {
+    "eyebrow": "Roulez avec nous",
+    "title": "Rejoignez le convoi",
+    "subtitle": "Inscrivez votre nom parmi les pilotes qui portent cette expédition. Nous envoyons des lettres qui sentent la pluie et l'huile moteur.",
+    "email_placeholder": "votre@email.com",
+    "name_placeholder": "Votre nom (facultatif)",
+    "city_placeholder": "Votre ville (facultatif)",
+    "message_placeholder": "Une ligne, si vous voulez",
+    "submit": "Rejoindre le convoi",
+    "submitting": "Envoi…",
+    "thanks": "Bienvenue dans la famille. Surveillez votre boîte mail.",
+    "error": "Une erreur est survenue. Réessayez.",
+    "social_title": "Suivez le voyage",
+    "social_body": "Fragments quotidiens sur Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Calendrier de l'expédition",
+    "meetup_body": "Les points de rencontre apparaîtront ici dès que les dates seront fixées.",
+    "meetup_coming": "Dates bientôt"
+  },
+  "story": {
+    "eyebrow": "L'histoire",
+    "title": "Un pilote. Une machine. Un continent.",
+    "rider_title": "Le Pilote",
+    "rider_body": "Cuir noir. Un visage jamais entièrement montré. Pas une marque — une présence. Le pilote est cette partie de vous qui veut partir et qui n'a jamais demandé la permission.",
+    "machine_title": "La Machine",
+    "machine_body": "Une Kawasaki Vulcan S, habillée de sacs en cuir. Silencieuse pour les villages, puissante pour les montagnes.",
+    "mission_title": "La Mission",
+    "mission_body": "Filmer, écrire, rouler — ramener l'Europe qui vit en dehors de l'autoroute. Celle des boulangers à cinq heures, des bergers à 3 000 mètres, des phares avalés par le brouillard.",
+    "philosophy_title": "La Philosophie",
+    "philosophy_body": "La liberté n'est pas une fuite.\nLa liberté, c'est le contrôle de sa propre direction.\n\nChaque kilomètre se mérite.\nChaque étape de la route transforme le pilote.\nPays différents. Langues différentes. Même son du moteur."
+  },
+  "footer": {
+    "tagline": "Même vent. Même route. Une famille.",
+    "follow": "Suivre",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Tous droits réservés.",
+    "language": "Langue"
+  },
+  "common": {
+    "learn_more": "En savoir plus",
+    "back": "Retour",
+    "of": "sur",
+    "to": "vers"
+  }
+}

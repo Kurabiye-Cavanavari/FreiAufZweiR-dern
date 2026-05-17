@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Acasă",
+    "route": "Rută",
+    "gallery": "Galerie",
+    "community": "Comunitate",
+    "story": "Poveste",
+    "support": "Susține"
+  },
+  "hero": {
+    "badge": "Expediție Continentală de 120 de Zile",
+    "title": "120 de zile Tur Europa",
+    "subtitle": "O singură călătorie. Mii de kilometri. Povești fără număr.",
+    "line": "De la Berlin la Istanbul. De la asfalt la legendă.",
+    "cta_explore": "Explorează ruta",
+    "cta_join": "Alătură-te expediției",
+    "cta_watch": "Vezi călătoria",
+    "scroll": "Derulează"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "Nu este o călătorie. Este un continent scris cu combustibil și tăcere.",
+    "body": "Patru faze. Douăzeci și șase de țări. Șaptezeci și două de orașe mari. Mii de sate pe care nicio hartă nu și le amintește. Un motociclist. O Kawasaki Vulcan S. O sută douăzeci de zile."
+  },
+  "support": {
+    "badge": "Această expediție nu există încă",
+    "title": "Devino parte din călătorie",
+    "kicker": "Motorul e rece. Tu ești scânteia.",
+    "lead": "Asphalt Odyssey este un vis care așteaptă să fie aprins. Fără oameni ca tine, motorul nu pornește niciodată.",
+    "body": "Fiecare kilometru al acestei expediții de 120 de zile prin peste 25 de țări depinde de cei care cred. Fără sponsori. Fără contract TV. Doar tu. Sprijinul tău umple rezervorul, repară mașina, hrănește motociclistul și pune camera la locul potrivit, în clipa potrivită.",
+    "cta_donate": "Dă combustibil expediției",
+    "cta_share": "Distribuie misiunea",
+    "why_title": "Unde merge sprijinul tău",
+    "why_1": "Combustibil și feriboturi în 26 de țări",
+    "why_2": "Întreținere, anvelope, ulei, piese",
+    "why_3": "Camere, drone, echipament documentar",
+    "why_4": "Cazare în sate pe care Google nu le știe",
+    "status": "Status: pre-lansare — colectarea este deschisă.",
+    "tagline": "Același vânt. Același drum. O singură familie."
+  },
+  "numbers": {
+    "eyebrow": "Scara",
+    "days_label": "Zile de mers",
+    "km_label": "Kilometri",
+    "cities_label": "Orașe mari",
+    "countries_label": "Țări",
+    "villages_label": "Sate",
+    "riders_label": "Motocicliști la bord"
+  },
+  "road": {
+    "title": "Drumul",
+    "body": "Nu autostrada. Nu taxa. Panglicile uitate dintre munți, asfaltul ud al unui sat de coastă la patru dimineața, pietrișul care cedează unei priveliști pe care nicio carte poștală nu a vândut-o."
+  },
+  "machine": {
+    "title": "Mașina",
+    "body": "O Kawasaki Vulcan S — fără podoabe, îmbrăcată în piele. Coburi laterale. Rezervor negru. O motocicletă care nu strigă. Pur și simplu merge mai departe.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Coburi din piele premium",
+    "spec_3": "Construită pentru orizontul lung"
+  },
+  "experience": {
+    "title": "Experiența",
+    "body": "Libertatea nu este un slogan. Este un rezervor care mai ține un sat. Frăția este un străin care îți toarnă cafea pe o trecătoare. Transformarea este ceea ce aduci acasă fără să fi împachetat.",
+    "line_1": "Singurătate pe trecători alpine.",
+    "line_2": "Frăție la focuri fără granițe.",
+    "line_3": "Europa ascunsă pe care nimeni nu o filmează."
+  },
+  "berlin": {
+    "title": "De la Berlin la Istanbul",
+    "from": "Poarta Brandenburg",
+    "to": "Sfânta Sofia",
+    "body": "Două orașe. Un arc. Între ele tot continentul — și fiecare versiune a ta pe care nu ai întâlnit-o."
+  },
+  "route_section": {
+    "eyebrow": "Cele patru capitole",
+    "title": "Un continent. Patru mișcări.",
+    "subtitle": "Alege o fază pentru a intra în capitol.",
+    "view_full": "Vezi traseul complet"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Europa de Nord / Țările Baltice / Scandinavia",
+      "days": "Zilele 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Bucla Europei de Vest",
+      "days": "Zilele 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Coridorul Alpin / Mediteranean",
+      "days": "Zilele 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balcani și Europa de Est",
+      "days": "Zilele 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Note din teren",
+    "title": "Cadre de pe drum",
+    "subtitle": "Linii de dronă, asfalt ud, sate ascunse.",
+    "view_all": "Deschide galeria"
+  },
+  "community": {
+    "eyebrow": "Mergi cu noi",
+    "title": "Alătură-te convoiului",
+    "subtitle": "Adaugă-ți numele motocicliștilor care duc această expediție. Trimitem scrisori care miros a ploaie și ulei de motor.",
+    "email_placeholder": "tu@email.ro",
+    "name_placeholder": "Numele tău (opțional)",
+    "city_placeholder": "Orașul tău (opțional)",
+    "message_placeholder": "Un rând, dacă vrei",
+    "submit": "Intră în convoi",
+    "submitting": "Se trimite…",
+    "thanks": "Bine ai venit în familie. Verifică inbox-ul curând.",
+    "error": "Ceva nu a mers. Încearcă din nou.",
+    "social_title": "Urmărește călătoria",
+    "social_body": "Fragmente zilnice pe Instagram, Facebook, TikTok, YouTube.",
+    "meetup_title": "Calendarul expediției",
+    "meetup_body": "Punctele de întâlnire vor apărea aici când datele vor fi stabilite.",
+    "meetup_coming": "Date în curând"
+  },
+  "story": {
+    "eyebrow": "Povestea",
+    "title": "Un motociclist. O mașină. Un continent.",
+    "rider_title": "Motociclistul",
+    "rider_body": "Piele neagră. Un chip niciodată arătat complet. Nu un brand — o prezență. Motociclistul este acea parte din tine care vrea să plece și nu a cerut voie.",
+    "machine_title": "Mașina",
+    "machine_body": "O Kawasaki Vulcan S cu coburi din piele. Liniștită pentru sate, puternică pentru munți.",
+    "mission_title": "Misiunea",
+    "mission_body": "Să filmăm, să scriem, să mergem — să aducem înapoi Europa care trăiește în afara autostrăzii. A brutarilor la cinci, a ciobanilor la 3000 m, a farurilor înghițite de ceață.",
+    "philosophy_title": "Filozofia",
+    "philosophy_body": "Libertatea nu este fugă.\nLibertatea este controlul propriei direcții.\n\nFiecare kilometru se câștigă.\nFiecare etapă a drumului schimbă motociclistul.\nȚări diferite. Limbi diferite. Același sunet de motor."
+  },
+  "footer": {
+    "tagline": "Același vânt. Același drum. O singură familie.",
+    "follow": "Urmărește",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Toate drepturile rezervate.",
+    "language": "Limbă"
+  },
+  "common": {
+    "learn_more": "Mai mult",
+    "back": "Înapoi",
+    "of": "/",
+    "to": "→"
+  }
+}

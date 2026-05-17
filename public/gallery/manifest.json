@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "src": "/assets/overview-de.png", "caption": "120 Tage Europa-Tour — Gesamtroute (DE)", "tag": "route" },
+    { "src": "/assets/phase1.png", "caption": "Phase 1 — Northern Europe / Baltics / Scandinavia", "tag": "route" },
+    { "src": "/assets/phase2.png", "caption": "Phase 2 — Western Europe Loop", "tag": "route" },
+    { "src": "/assets/phase3.png", "caption": "Phase 3 — Alpine / Mediterranean Corridor", "tag": "route" },
+    { "src": "/assets/phase4.png", "caption": "Phase 4 — Balkans & Eastern Europe Deep Dive", "tag": "route" },
+    { "src": "/assets/vulcan.jpg", "caption": "The Machine — Kawasaki Vulcan S", "tag": "machine" },
+    { "src": "/assets/sticker.png", "caption": "Asphalt Odyssey — The Mark", "tag": "brand" }
+  ]
+}

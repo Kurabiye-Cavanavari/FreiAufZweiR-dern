@@ -1,0 +1,151 @@
+{
+  "nav": {
+    "home": "Domov",
+    "route": "Pot",
+    "gallery": "Galerija",
+    "community": "Skupnost",
+    "story": "Zgodba",
+    "support": "Podpri"
+  },
+  "hero": {
+    "badge": "120-dnevna celinska odprava",
+    "title": "120 dni Evropa-tura",
+    "subtitle": "Eno potovanje. Tisoči kilometrov. Neštete zgodbe.",
+    "line": "Iz Berlina v Istanbul. Iz asfalta v legendo.",
+    "cta_explore": "Razišči pot",
+    "cta_join": "Pridruži se odpravi",
+    "cta_watch": "Glej potovanje",
+    "scroll": "Drsi"
+  },
+  "intro": {
+    "eyebrow": "Asphalt Odyssey",
+    "headline": "To ni izlet. To je celina, zapisana z gorivom in tišino.",
+    "body": "Štiri faze. Šestindvajset držav. Dvainsedemdeset velikih mest. Tisoči vasi, ki se jih nobeden zemljevid ne spomni. En voznik. Ena Kawasaki Vulcan S. Sto dvajset dni."
+  },
+  "support": {
+    "badge": "Te odprave še ni",
+    "title": "Postani del potovanja",
+    "kicker": "Motor je hladen. Ti si iskra.",
+    "lead": "Asphalt Odyssey je sanje, ki čakajo, da se vžgejo. Brez ljudi, kot si ti, motor nikoli ne steče.",
+    "body": "Vsak kilometer te 120-dnevne odprave čez več kot 25 držav je odvisen od tistih, ki verjamejo. Brez sponzorjev. Brez TV pogodb. Samo ti. Tvoja podpora polni rezervoar, popravlja stroj, hrani voznika in postavi kamero na pravo mesto v pravem trenutku.",
+    "cta_donate": "Daj odpravi gorivo",
+    "cta_share": "Deli poslanstvo",
+    "why_title": "Kam gre tvoja podpora",
+    "why_1": "Gorivo in trajekti v 26 državah",
+    "why_2": "Servis, pnevmatike, olje, deli",
+    "why_3": "Kamere, droni, dokumentarna oprema",
+    "why_4": "Nastanitev v vaseh, ki jih Google ne pozna",
+    "status": "Status: pred zagonom — zbiranje odprto.",
+    "tagline": "Isti veter. Ista cesta. Ena družina."
+  },
+  "numbers": {
+    "eyebrow": "Razsežnost",
+    "days_label": "Dnevi vožnje",
+    "km_label": "Kilometri",
+    "cities_label": "Velika mesta",
+    "countries_label": "Države",
+    "villages_label": "Vasi",
+    "riders_label": "Vozniki na krovu"
+  },
+  "road": {
+    "title": "Cesta",
+    "body": "Ne avtocesta. Ne cestnine. Pozabljeni trakovi med gorami, moker asfalt obalne vasi ob štirih zjutraj, gramoz, ki se umakne razgledu, ki ga nobena razglednica ni prodala."
+  },
+  "machine": {
+    "title": "Stroj",
+    "body": "Kawasaki Vulcan S — brez okraskov, oblečena v usnje. Stranske torbe. Črn rezervoar. Motor, ki ne kriči. Samo gre naprej.",
+    "spec_1": "Kawasaki Vulcan S",
+    "spec_2": "Premium usnjene stranske torbe",
+    "spec_3": "Zgrajena za dolg horizont"
+  },
+  "experience": {
+    "title": "Doživetje",
+    "body": "Svoboda ni slogan. Je rezervoar, ki zdrži še eno vas. Bratstvo je tujec, ki ti toči kavo na prelazu. Preobrazba je tisto, kar prineseš domov, ne da bi spakiral.",
+    "line_1": "Samota na alpskih prelazih.",
+    "line_2": "Bratstvo ob ognjih brez meja.",
+    "line_3": "Skrita Evropa, ki je nihče ne snema."
+  },
+  "berlin": {
+    "title": "Iz Berlina v Istanbul",
+    "from": "Brandenburška vrata",
+    "to": "Hagija Sofija",
+    "body": "Dve mesti. En lok. Med njima cela celina — in vsaka različica tebe, ki je nisi srečal."
+  },
+  "route_section": {
+    "eyebrow": "Štiri poglavja",
+    "title": "Ena celina. Štiri gibanja.",
+    "subtitle": "Izberi fazo in vstopi v poglavje.",
+    "view_full": "Poglej celotno pot"
+  },
+  "phases": {
+    "phase1": {
+      "title": "Severna Evropa / Baltik / Skandinavija",
+      "days": "Dnevi 1–30",
+      "km": "≈5.800 km"
+    },
+    "phase2": {
+      "title": "Zahodnoevropska zanka",
+      "days": "Dnevi 31–60",
+      "km": "≈5.800 km"
+    },
+    "phase3": {
+      "title": "Alpski / sredozemski koridor",
+      "days": "Dnevi 61–90",
+      "km": "≈6.500 km"
+    },
+    "phase4": {
+      "title": "Balkan in Vzhodna Evropa",
+      "days": "Dnevi 91–120",
+      "km": "≈6.200 km"
+    }
+  },
+  "gallery_section": {
+    "eyebrow": "Terenske beležke",
+    "title": "Kadri s ceste",
+    "subtitle": "Drone črte, moker asfalt, skrite vasi.",
+    "view_all": "Odpri galerijo"
+  },
+  "community": {
+    "eyebrow": "Vozi z nami",
+    "title": "Pridruži se konvoju",
+    "subtitle": "Dopiši svoje ime k voznikom, ki nosijo to odpravo. Pišemo pisma, ki dišijo po dežju in motornem olju.",
+    "email_placeholder": "tvoj@email.si",
+    "name_placeholder": "Tvoje ime (neobvezno)",
+    "city_placeholder": "Tvoje mesto (neobvezno)",
+    "message_placeholder": "Vrstica, če želiš",
+    "submit": "Pridruži se konvoju",
+    "submitting": "Pošiljam…",
+    "thanks": "Dobrodošel v družini. Preveri nabiralnik kmalu.",
+    "error": "Nekaj je šlo narobe. Poskusi znova.",
+    "social_title": "Sledi potovanju",
+    "social_body": "Dnevni utrinki na Instagramu, Facebooku, TikToku, YouTubu.",
+    "meetup_title": "Koledar odprave",
+    "meetup_body": "Točke srečanja se prikažejo, ko bodo datumi.",
+    "meetup_coming": "Datumi kmalu"
+  },
+  "story": {
+    "eyebrow": "Zgodba",
+    "title": "Voznik. Stroj. Celina.",
+    "rider_title": "Voznik",
+    "rider_body": "Črno usnje. Obraz, ki nikoli ni povsem pokazan. Ni znamka — je prisotnost. Voznik je tisti del tebe, ki želi oditi in nikoli ni prosil za dovoljenje.",
+    "machine_title": "Stroj",
+    "machine_body": "Kawasaki Vulcan S z usnjenimi stranskimi torbami. Dovolj tih za vasi, dovolj močan za gore.",
+    "mission_title": "Poslanstvo",
+    "mission_body": "Snemati, pisati, voziti — vrniti Evropo, ki živi ob avtocesti. Pekov ob petih, pastirjev na 3000 metrih, žarometov, ki jih požre megla.",
+    "philosophy_title": "Filozofija",
+    "philosophy_body": "Svoboda ni beg.\nSvoboda je nadzor nad lastno smerjo.\n\nVsak kilometer si je treba prislužiti.\nVsaka faza poti spreminja voznika.\nDruge dežele. Drugi jeziki. Isti zvok motorja."
+  },
+  "footer": {
+    "tagline": "Isti veter. Ista cesta. Ena družina.",
+    "follow": "Sledi",
+    "brand_line": "Asphalt Odyssey · FreiAufZweiRädern",
+    "rights": "Vse pravice pridržane.",
+    "language": "Jezik"
+  },
+  "common": {
+    "learn_more": "Več",
+    "back": "Nazaj",
+    "of": "/",
+    "to": "→"
+  }
+}
